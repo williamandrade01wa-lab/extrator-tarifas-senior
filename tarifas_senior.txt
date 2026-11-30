@@ -937,9 +937,9 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 16029;Expresso 1002 - Cartão Recife X Nazaré da Mata (Linha 30);Expresso 1002;22,50;5;10;PE;Jaboatão dos Guararapes;17/07/2026
 16030;Expresso 1002 - Cartão Recife X São Lourenço da Mata;Expresso 1002;8,00;5;10;PE;Jaboatão dos Guararapes;17/07/2026
 19765;Expresso 1002 - Cartão Recife X Tracunhaém;Expresso 1002;21,50;5;10;PE;Jaboatão dos Guararapes;17/07/2026
-5416;Rodotur Turismo - Cartão Goiana X Igarassu;Rodotur Turismo - Novo Sistema;9,50;5;10;PE;Olinda;17/07/2026
+5416;Rodotur Turismo - Cartão Goiana X Igarassu;Rodotur Turismo - Novo Sistema;11,00;5;10;PE;Olinda;30/11/2026
 5417;Rodotur Turismo - Cartão Goiana X Paulista;Rodotur Turismo - Novo Sistema;13,50;5;10;PE;Olinda;17/07/2026
-5418;Rodotur Turismo - Cartão Goiana X Recife;Rodotur Turismo - Novo Sistema;18,00;5;10;PE;Olinda;17/07/2026
+5418;Rodotur Turismo - Cartão Goiana X Recife;Rodotur Turismo - Novo Sistema;20,00;5;10;PE;Olinda;30/11/2026
 9045;Rodotur Turismo - Cartão Igarassu X Ponta de Pedra;Rodotur Turismo - Novo Sistema;15,00;5;10;PE;Olinda;19/11/2026
 9273;Rodotur Turismo - Cartão Goiana X Itaquitinga;Rodotur Turismo - Novo Sistema;6,00;5;10;PE;Olinda;07/12/2023
 9753;Rodotur Turismo - Cartão Abreu e Lima X Goiana;Rodotur Turismo - Novo Sistema;11,00;5;10;PE;Olinda;17/07/2026
