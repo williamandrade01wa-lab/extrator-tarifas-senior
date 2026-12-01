@@ -2424,14 +2424,6 @@
         "cidade": "Jataí"
     },
     {
-        "codigo": "284",
-        "nome": "Urban - Cartão Municipal Anápolis",
-        "fornecedor": "Urban",
-        "valor": "5,25",
-        "uf": "GO",
-        "cidade": "Anápolis"
-    },
-    {
         "codigo": "19936",
         "nome": "Urban - Cartão Municipal Anápolis",
         "fornecedor": "Urban - Novo Sistema",
@@ -6646,6 +6638,14 @@
         "valor": "4,60",
         "uf": "PA",
         "cidade": "Barcarena"
+    },
+    {
+        "codigo": "19939",
+        "nome": "Conecta - Marabá - Cartão Municipal Marabá",
+        "fornecedor": "Conecta - Marabá",
+        "valor": "4,00",
+        "uf": "PA",
+        "cidade": "Marabá"
     },
     {
         "codigo": "16054",
@@ -13910,6 +13910,14 @@
         "valor": "5,55",
         "uf": "SC",
         "cidade": "Santa Catarina"
+    },
+    {
+        "codigo": "19940",
+        "nome": "Coopersertão - Cartão Itabaiana X Ribeirópolis",
+        "fornecedor": "Coopersertão",
+        "valor": "7,80",
+        "uf": "SE",
+        "cidade": "Ribeirópolis"
     },
     {
         "codigo": "5318",
