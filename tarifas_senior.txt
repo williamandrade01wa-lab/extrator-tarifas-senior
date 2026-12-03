@@ -1,5 +1,5 @@
 Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data Tarifa
-2336;RBTrans - Cartão Municipal Rio Branco;RBTrans;3,50;5;10;AC;RIO BRANCO;26/10/2021
+2336;JTP Transportes - Cartão Municipal Rio Branco;JTP Transportes - Rio Branco;3,50;5;10;AC;RIO BRANCO;26/10/2021
 15196;Bem Mobilidade - Cartão Rio Largo X Via Mata do Rolo;Bem Mobilidade (Transpal);6,90;5;10;AL;Maceió;07/01/2025
 15197;Bem Mobilidade - Cartão Aeroporto X Ponta Verde;Bem Mobilidade (Transpal);6,90;5;10;AL;Maceió;07/01/2025
 15198;Bem Mobilidade - Cartão Cruzeiro do Sul;Bem Mobilidade (Transpal);5,90;5;10;AL;Maceió;07/01/2025
@@ -302,6 +302,7 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 1340;SITPASS - Cartão Municipal Goiânia;Sitpass;4,30;3;10;GO;Goiânia;19/04/2019
 5533;Transduarte Passaredo - Cartão Municipal Catalão;Transduarte;5,00;5;10;GO;Catalão;13/01/2023
 9933;Translocave - Cartão Municipal Jataí;Translocave - Jataí;4,30;5;10;GO;Jataí;26/12/2022
+284;Urban - Cartão Municipal Anápolis;Urban;5,25;5;10;GO;Anápolis;05/12/2024
 19936;Urban - Cartão Municipal Anápolis;Urban - Novo Sistema;5,25;5;10;GO;Anápolis;24/11/2026
 15924;Viação Itapetinga - Rio Verde - Novo Sistema - Cartão Municipal Rio Verde;Viação Itapetinga - Rio Verde - Novo Sistema;2,00;5;10;GO;Rio Verde;13/02/2026
 5773;Ratrans Imperatriz - Cartão Urbano Imperatriz;Ratrans;4,75;5;10;MA;Imperatriz;12/03/2024
@@ -1019,6 +1020,8 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 16001;São Braz - Cartão Campo Novo X Santa Felicidade;São Braz;5,90;5;10;PR;Campo Magro;17/06/2026
 15992;São José - São José dos Pinhais - Cartão Quississana X Guadalupe;São José - São José dos Pinhais;5,90;5;10;SP;São José dos Pinhais;17/06/2026
 8233;Sorrido de Toledo - Cartão São José X Toledo (Seccionado);Sorriso de Toledo - Metropolitano;9,30;5;10;PR;Toledo;19/05/2026
+19943;Sorrido de Toledo - Cartão Ouro Verde do Oeste X Toledo;Sorriso de Toledo - Metropolitano;6,85;5;10;PR;Toledo;02/12/2026
+19944;Sorrido de Toledo - Cartão São José das Palmeiras X Toledo;Sorriso de Toledo - Metropolitano;9,80;5;10;PR;Toledo;02/12/2026
 15639;Sorriso de Toledo - Cartão Municipal Sorriso de Toledo;Sorriso de Toledo - Municipal Novo Sistema;3,50;5;10;PR;Toledo;11/03/2025
 19721;Sorriso de Toledo - Cartão Distrital Sorriso de Toledo;Sorriso de Toledo - Municipal Novo Sistema;5,00;5;10;PR;Toledo;26/05/2026
 15988;Tamandaré - Cartão Caiuá X Cachoeira;Tamandaré (Metrocard);5,50;5;10;PR;Almirante Tamandaré;19/08/2025
@@ -3179,6 +3182,8 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 19674;Viação Santa Cruz (QR-Code) - Cartão Alfenas X Campos Gerais;Viação Santa Cruz - QR-Code;22,30;5;10;SP;Mogi Mirim;20/05/2026
 19675;Viação Santa Cruz (QR-Code) - Cartão Campos Gerais X Alfenas;Viação Santa Cruz - QR-Code;19,95;5;10;SP;Mogi Mirim;20/05/2026
 19836;Viação Santa Cruz (QR-Code) - Cartão Cambuquira X São Paulo;Viação Santa Cruz - QR-Code;210,00;5;10;SP;Mogi Mirim;25/09/2026
+19945;Viação Santa Cruz (QR-Code) - Cartão Pouso Alegre X Borda da Mata;Viação Santa Cruz - QR-Code;16,25;5;10;SP;Mogi Mirim;02/12/2026
+19946;Viação Santa Cruz (QR-Code) - Cartão Borda da Mata X Pouso Alegre;Viação Santa Cruz - QR-Code;15,20;5;10;SP;Mogi Mirim;02/12/2026
 15720;Viação São Bento - Cartão Ribeirão Preto X Brodowski;Viação São Bento - Novo Sistema;9,35;5;10;SP;Ribeirão Preto;17/07/2026
 15721;Viação São Bento - Cartão Ribeirão Preto X Serra Azul;Viação São Bento - Novo Sistema;9,35;5;10;SP;Ribeirão Preto;17/07/2026
 15722;Viação São Bento - Cartão Sertãozinho X Barrinha;Viação São Bento - Novo Sistema;9,25;5;10;SP;Ribeirão Preto;17/07/2026

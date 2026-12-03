@@ -1,8 +1,8 @@
 [
     {
         "codigo": "2336",
-        "nome": "RBTrans - Cartão Municipal Rio Branco",
-        "fornecedor": "RBTrans",
+        "nome": "JTP Transportes - Cartão Municipal Rio Branco",
+        "fornecedor": "JTP Transportes - Rio Branco",
         "valor": "3,50",
         "uf": "AC",
         "cidade": "RIO BRANCO"
@@ -2422,6 +2422,14 @@
         "valor": "4,30",
         "uf": "GO",
         "cidade": "Jataí"
+    },
+    {
+        "codigo": "284",
+        "nome": "Urban - Cartão Municipal Anápolis",
+        "fornecedor": "Urban",
+        "valor": "5,25",
+        "uf": "GO",
+        "cidade": "Anápolis"
     },
     {
         "codigo": "19936",
@@ -8156,6 +8164,22 @@
         "nome": "Sorrido de Toledo - Cartão São José X Toledo (Seccionado)",
         "fornecedor": "Sorriso de Toledo - Metropolitano",
         "valor": "9,30",
+        "uf": "PR",
+        "cidade": "Toledo"
+    },
+    {
+        "codigo": "19943",
+        "nome": "Sorrido de Toledo - Cartão Ouro Verde do Oeste X Toledo",
+        "fornecedor": "Sorriso de Toledo - Metropolitano",
+        "valor": "6,85",
+        "uf": "PR",
+        "cidade": "Toledo"
+    },
+    {
+        "codigo": "19944",
+        "nome": "Sorrido de Toledo - Cartão São José das Palmeiras X Toledo",
+        "fornecedor": "Sorriso de Toledo - Metropolitano",
+        "valor": "9,80",
         "uf": "PR",
         "cidade": "Toledo"
     },
@@ -25436,6 +25460,22 @@
         "nome": "Viação Santa Cruz (QR-Code) - Cartão Cambuquira X São Paulo",
         "fornecedor": "Viação Santa Cruz - QR-Code",
         "valor": "210,00",
+        "uf": "SP",
+        "cidade": "Mogi Mirim"
+    },
+    {
+        "codigo": "19945",
+        "nome": "Viação Santa Cruz (QR-Code) - Cartão Pouso Alegre X Borda da Mata",
+        "fornecedor": "Viação Santa Cruz - QR-Code",
+        "valor": "16,25",
+        "uf": "SP",
+        "cidade": "Mogi Mirim"
+    },
+    {
+        "codigo": "19946",
+        "nome": "Viação Santa Cruz (QR-Code) - Cartão Borda da Mata X Pouso Alegre",
+        "fornecedor": "Viação Santa Cruz - QR-Code",
+        "valor": "15,20",
         "uf": "SP",
         "cidade": "Mogi Mirim"
     },
