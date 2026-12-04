@@ -137,10 +137,10 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 15467;Viação Itamaraju - Cartão Municipal Itamaraju;Viação Itamaraju;4,00;5;10;BA;Itamaraju;04/12/2024
 15143;Viação Itapetinga - Cartão Municipal Itapetinga;Viação Itapetinga;4,00;5;10;BA;Itapetinga;17/06/2024
 8877;Viação Cidade Porto Seguro - Cartão Municipal Porto Seguro;Viação Porto Seguro;5,00;5;10;BA;Porto Seguro;10/01/2025
-10460;Meupasse - Cartão Pacajus X Fortaleza;Meupasse;11,00;5;10;CE;Pacajus;11/10/2023
-15714;Meupasse - Cartão Pacajus X Pedras;Meupasse;8,15;5;10;CE;Pacajus;23/05/2025
-16218;Meupasse - Cartão Fortaleza X Itaitinga;Meupasse;8,50;5;10;CE;Pacajus;29/10/2025
-16281;Meupasse - Cartão Aquiraz X Porto das Dunas;Meupasse;4,50;5;10;CE;Pacajus;03/12/2025
+16034;Meupasse - Cartão Pacajus X Fortaleza;Meupasse - QR-Code;11,00;5;10;CE;Pacajus;03/12/2026
+19947;Meupasse - Cartão Pacajus X Pedras;Meupasse - QR-Code;8,15;5;10;CE;Pacajus;03/12/2026
+19948;Meupasse - Cartão Fortaleza X Itaitinga;Meupasse - QR-Code;8,50;5;10;CE;Pacajus;03/12/2026
+19949;Meupasse - Cartão Aquiraz X Porto das Dunas;Meupasse - QR-Code;4,50;5;10;CE;Pacajus;03/12/2026
 6154;Sindiônibus - Juazeiro - Cartão Municipal Juazeiro (Cariri);Sindiônibus - Juazeiro;3,00;5;10;CE;Fortaleza;28/06/2023
 6155;Sindiônibus - Juazeiro - Cartão Intermunicipal Juazeiro (Cariri);Sindiônibus - Juazeiro;4,65;5;10;CE;Fortaleza;06/01/2026
 6593;Sindiônibus - Juazeiro - Cartão Missão Velha Juazeiro (Cariri);Sindiônibus - Juazeiro;8,00;5;10;CE;Fortaleza;15/04/2024
@@ -302,7 +302,6 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 1340;SITPASS - Cartão Municipal Goiânia;Sitpass;4,30;3;10;GO;Goiânia;19/04/2019
 5533;Transduarte Passaredo - Cartão Municipal Catalão;Transduarte;5,00;5;10;GO;Catalão;13/01/2023
 9933;Translocave - Cartão Municipal Jataí;Translocave - Jataí;4,30;5;10;GO;Jataí;26/12/2022
-284;Urban - Cartão Municipal Anápolis;Urban;5,25;5;10;GO;Anápolis;05/12/2024
 19936;Urban - Cartão Municipal Anápolis;Urban - Novo Sistema;5,25;5;10;GO;Anápolis;24/11/2026
 15924;Viação Itapetinga - Rio Verde - Novo Sistema - Cartão Municipal Rio Verde;Viação Itapetinga - Rio Verde - Novo Sistema;2,00;5;10;GO;Rio Verde;13/02/2026
 5773;Ratrans Imperatriz - Cartão Urbano Imperatriz;Ratrans;4,75;5;10;MA;Imperatriz;12/03/2024
@@ -1246,7 +1245,7 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 2300;Auto Viação Vale do Sol - Cartão Santa Cruz X Vera Cruz;Auto Viação Vale do Sol;7,80;5;10;RS;Santa Cruz do Sul;13/04/2026
 6580;Bento Transportes (Farroupilha) - Cartão Urbano Farroupilha;Bento Transportes - Farroupilha;6,00;5;10;RS;Farroupilha;23/02/2026
 8960;Bento Transportes (Farroupilha) - Cartão Farroupilha X Carlos Barbosa;Bento Transportes - Farroupilha;9,25;5;10;RS;Farroupilha;26/11/2026
-8961;Bento Transportes (Farroupilha) - Cartão Nova Sardenha X Carlos Barbosa;Bento Transportes - Farroupilha;8,50;5;10;RS;Farroupilha;05/11/2025
+8961;Bento Transportes (Farroupilha) - Cartão Nova Sardenha X Carlos Barbosa;Bento Transportes - Farroupilha;9,25;5;10;RS;Farroupilha;03/12/2026
 15556;Caiense - Cartão Municipal São Sebastião do Caí;Caiense;5,25;5;10;RS;São Sebastião do Caí;14/01/2025
 2837;Caxiense - Cartão Caxias do Sul X Flores da Cunha / Porto Alegre e Região;Caxiense;9,25;5;10;RS;Porto Alegre;18/06/2026
 2847;Caxiense - Cartão Otávio Rocha X Caxias do Sul (Vila Santa Justina) / Porto Alegre e Região;Caxiense;8,15;5;10;RS;Porto Alegre;21/03/2025
@@ -1605,7 +1604,6 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 2273;Viação Chapecó - Cartão Municipal Chapecó;Auto Viação Chapecó;5,50;5;10;SC;Chapecó;06/11/2026
 19436;Auto Viação Pinhalzinhho - Cartão Municipal Pinhalzinho;Auto Viação Pinhalzinho;4,54;5;10;SC;Pinhalzinho;18/12/2025
 8174;Auto Viação Rainha - Cartão Indaial X Blumenau;Auto Viação Rainha;9,45;5;10;SC;Indaial;09/09/2026
-19884;Bompani - Cartão Belchior X Blumenau;Bompani;9,75;5;10;SC;Luiz Alves;10/09/2026
 8958;Canarinho (Guaramirim) - Cartão Jaraguá X Schroeder (via Santa Luzia);Canarinho (Guaramirim);7,75;5;10;SC;Jaraguá do Sul;27/07/2026
 8959;Canarinho (Guaramirim) - Cartão Guaramirim;Canarinho (Guaramirim);6,35;5;10;SC;Jaraguá do Sul;27/07/2026
 19617;Canarinho (Guaramirim) - Cartão Jaraguá do Sul X Guaramirim;Canarinho (Guaramirim);6,35;5;10;SC;Jaraguá do Sul;28/07/2026
@@ -1984,7 +1982,7 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 7102;Consórcio Bus Mais - Cartão Indaiatuba X Monte Mor (Linha 610);Consórcio Bus +;5,40;5;10;SP;Campinas;26/01/2020
 7103;Consórcio Bus Mais - Cartão Indaiatuba X Americana (Linha 611);Consórcio Bus +;8,55;5;10;SP;Campinas;26/01/2020
 8305;Consórcio Bus Mais - Cartão Bus + Variável;Consórcio Bus +;0,01;5;10;SP;Campinas;01/01/2000
-7090;Consórcio Bus Mais - Cartão Indaiatuba X Campinas (Linha 600);Consórcio Bus Mais;8,05;5;10;SP;Campinas;06/01/2026
+7090;Consórcio Bus Mais - Cartão Indaiatuba X Campinas (Linha 600);Consórcio Bus Mais;8,25;5;10;SP;Campinas;03/12/2026
 7091;Consórcio Bus Mais - Cartão Indaiatuba X Campinas (Linha 601);Consórcio Bus Mais;8,05;5;10;SP;Campinas;06/01/2026
 7092;Consórcio Bus Mais - Cartão Paulínia X Campinas (Linha 604);Consórcio Bus Mais;6,55;5;10;SP;Campinas;06/01/2026
 7093;Consórcio Bus Mais - Cartão Paulínia X Campinas (Linha 604DV1);Consórcio Bus Mais;6,55;5;10;SP;Campinas;06/01/2026

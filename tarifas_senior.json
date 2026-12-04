@@ -1104,33 +1104,33 @@
         "cidade": "Porto Seguro"
     },
     {
-        "codigo": "10460",
+        "codigo": "16034",
         "nome": "Meupasse - Cartão Pacajus X Fortaleza",
-        "fornecedor": "Meupasse",
+        "fornecedor": "Meupasse - QR-Code",
         "valor": "11,00",
         "uf": "CE",
         "cidade": "Pacajus"
     },
     {
-        "codigo": "15714",
+        "codigo": "19947",
         "nome": "Meupasse - Cartão Pacajus X Pedras",
-        "fornecedor": "Meupasse",
+        "fornecedor": "Meupasse - QR-Code",
         "valor": "8,15",
         "uf": "CE",
         "cidade": "Pacajus"
     },
     {
-        "codigo": "16218",
+        "codigo": "19948",
         "nome": "Meupasse - Cartão Fortaleza X Itaitinga",
-        "fornecedor": "Meupasse",
+        "fornecedor": "Meupasse - QR-Code",
         "valor": "8,50",
         "uf": "CE",
         "cidade": "Pacajus"
     },
     {
-        "codigo": "16281",
+        "codigo": "19949",
         "nome": "Meupasse - Cartão Aquiraz X Porto das Dunas",
-        "fornecedor": "Meupasse",
+        "fornecedor": "Meupasse - QR-Code",
         "valor": "4,50",
         "uf": "CE",
         "cidade": "Pacajus"
@@ -2422,14 +2422,6 @@
         "valor": "4,30",
         "uf": "GO",
         "cidade": "Jataí"
-    },
-    {
-        "codigo": "284",
-        "nome": "Urban - Cartão Municipal Anápolis",
-        "fornecedor": "Urban",
-        "valor": "5,25",
-        "uf": "GO",
-        "cidade": "Anápolis"
     },
     {
         "codigo": "19936",
@@ -9979,7 +9971,7 @@
         "codigo": "8961",
         "nome": "Bento Transportes (Farroupilha) - Cartão Nova Sardenha X Carlos Barbosa",
         "fornecedor": "Bento Transportes - Farroupilha",
-        "valor": "8,50",
+        "valor": "9,25",
         "uf": "RS",
         "cidade": "Farroupilha"
     },
@@ -12846,14 +12838,6 @@
         "valor": "9,45",
         "uf": "SC",
         "cidade": "Indaial"
-    },
-    {
-        "codigo": "19884",
-        "nome": "Bompani - Cartão Belchior X Blumenau",
-        "fornecedor": "Bompani",
-        "valor": "9,75",
-        "uf": "SC",
-        "cidade": "Luiz Alves"
     },
     {
         "codigo": "8958",
@@ -15883,7 +15867,7 @@
         "codigo": "7090",
         "nome": "Consórcio Bus Mais - Cartão Indaiatuba X Campinas (Linha 600)",
         "fornecedor": "Consórcio Bus Mais",
-        "valor": "8,05",
+        "valor": "8,25",
         "uf": "SP",
         "cidade": "Campinas"
     },
