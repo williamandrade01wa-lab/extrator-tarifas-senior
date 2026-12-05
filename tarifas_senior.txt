@@ -131,6 +131,7 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 5221;Viação Santa Clara - Cartão Municipal Duque de Caxias;Santa Clara;4,10;5;10;BA;Teixera de Freitas;23/02/2020
 5227;Viação Santa Clara - Cartão Municipal Teixeira de Freitas;Santa Clara;3,70;5;10;BA;Teixera de Freitas;23/02/2020
 9295;Joafra Transportes - Cartão Juazeiro X Sobradinho;Setranvasf (Joafra);16,00;5;10;BA;Juazeiro;30/08/2023
+19950;Univale - BA - Cartão Nova Dias D Ávila X Salvador;Univale - BA;15,30;5;10;BA;Dias D ávila;04/12/2026
 3825;Via Feira - Cartão Municipal Feira de Santana;Via Feira;5,40;5;10;BA;Feira de Santana;19/01/2026
 15948;Viação Águia Azul - Cartão Arraial X Trancoso;Viação Águia Azul;18,00;5;10;BA;Arraial D ajuda;30/07/2025
 2335;Viação Cidade de Barreiras - Cartão Municipal Barreiras;Viação Cidade de Barreiras;5,00;5;10;BA;Barreiras;08/06/2026
@@ -1270,8 +1271,8 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 15193;Coleurb - Eletrônico - Cartão Municipal Passo Fundo;Coleurb - Eletrônico;6,00;5;10;RS;Passo Fundo;03/11/2025
 15352;Comur - Esteio - Cartão Municipal Esteio;Comur - Esteio;4,00;5;10;RS;Esteio;12/09/2024
 15131;Comur - Cartão Municipal Novo Hamburgo;Comur - Novo Hamburgo;5,20;5;10;RS;Novo Hamburgo;10/06/2024
+16033;Consórcio TC - Santa Cruz do Sul - Cartão Santa Cruz do Sul;Consórcio TC - Santa Cruz do Sul;5,80;5;10;RS;Santa Cruz do Sul;04/12/2026
 16058;Cribus - Cartão Municipal Criciúma;Cribus;5,75;5;10;SC;Criciúma;28/08/2025
-2295;CSC Santa Cruz do Sul - Cartão Santa Cruz do Sul;CSC Santa Cruz do Sul;5,80;5;10;RS;Santa Cruz do Sul;08/06/2026
 5423;CTC Bagé - Cartão Bagé Municipal;CTC Bagé;5,50;5;10;RS;Bagé;14/04/2026
 19476;Empresa Vencato - Cartão Porto Alegre X Mariana Pimentel;Empresa Vencato;36,55;5;10;RS;Porto Alegre;16/01/2026
 3920;Expresso Assur - Cartão Guaíba Urbano;Expresso Assur;5,00;5;10;RS;Guaiba;20/04/2026
@@ -1992,7 +1993,7 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 7097;Consórcio Bus Mais - Cartão Cosmópolis X Campinas (Linha 606DV1);Consórcio Bus Mais;8,90;5;10;SP;Campinas;06/01/2026
 7098;Consórcio Bus Mais - Cartão Artur Nogueira X Campinas (Linha 606EX1);Consórcio Bus Mais;8,90;5;10;SP;Campinas;06/01/2026
 7099;Consórcio Bus Mais - Cartão Cosmópolis X Campinas (Linha 607);Consórcio Bus Mais;8,25;5;10;SP;Campinas;06/01/2026
-7100;Consórcio Bus Mais - Cartão Cosmópolis X Engenheiro Coelho (Linha 608);Consórcio Bus Mais;7,25;5;10;SP;Campinas;06/01/2026
+7100;Consórcio Bus Mais - Cartão Cosmópolis X Engenheiro Coelho (Linha 608);Consórcio Bus Mais;7,45;5;10;SP;Campinas;04/12/2026
 7101;Consórcio Bus Mais - Cartão Paulínia X Cosmópolis (Linha 609);Consórcio Bus Mais;7,40;5;10;SP;Campinas;06/01/2026
 7104;Consórcio Bus Mais - Cartão Jaguariúna X Campinas (Linha 612);Consórcio Bus Mais;9,40;5;10;SP;Campinas;06/01/2026
 7105;Consórcio Bus Mais - Cartão Jaguariúna X Campinas (Linha 612EX1 mudou para DV1);Consórcio Bus Mais;9,40;5;10;SP;Campinas;06/01/2026
@@ -3025,7 +3026,7 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 715;Viação Nardelli - Cartão Salto Municipal;Viação Nardelli - Sancetur;4,20;5;10;SP;Salto;16/08/2021
 9267;Viação Paraty (Jaboticabal) - Cartão Municipal Jaboticabal;Viação Paraty (Jaboticabal);3,40;5;10;SP;Araraquara;03/03/2022
 3405;Viação Paraty - Cartão Araraquara X São Carlos;Viação Paraty - Intermunicipal;12,10;5;10;SP;Araraquara;22/07/2026
-3406;Viação Paraty - Cartão Matão X Araraquara;Viação Paraty - Intermunicipal;10,55;5;10;SP;Araraquara;01/07/2025
+3406;Viação Paraty - Cartão Matão X Araraquara;Viação Paraty - Intermunicipal;11,05;5;10;SP;Araraquara;04/12/2026
 3407;Viação Paraty - Cartão Matão Municipal;Viação Paraty - Intermunicipal;5,60;5;10;SP;Araraquara;22/07/2026
 3410;Viação Paraty - Cartão Matão (Dobrada) X Santa Ernestina;Viação Paraty - Intermunicipal;6,60;5;10;SP;Araraquara;01/07/2025
 3412;Viação Paraty - Cartão Matão X Taquaritinga (Suburbana);Viação Paraty - Intermunicipal;10,75;5;10;SP;Araraquara;22/07/2026

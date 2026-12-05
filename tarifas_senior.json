@@ -1056,6 +1056,14 @@
         "cidade": "Juazeiro"
     },
     {
+        "codigo": "19950",
+        "nome": "Univale - BA - Cartão Nova Dias D Ávila X Salvador",
+        "fornecedor": "Univale - BA",
+        "valor": "15,30",
+        "uf": "BA",
+        "cidade": "Dias D ávila"
+    },
+    {
         "codigo": "3825",
         "nome": "Via Feira - Cartão Municipal Feira de Santana",
         "fornecedor": "Via Feira",
@@ -10168,20 +10176,20 @@
         "cidade": "Novo Hamburgo"
     },
     {
+        "codigo": "16033",
+        "nome": "Consórcio TC - Santa Cruz do Sul - Cartão Santa Cruz do Sul",
+        "fornecedor": "Consórcio TC - Santa Cruz do Sul",
+        "valor": "5,80",
+        "uf": "RS",
+        "cidade": "Santa Cruz do Sul"
+    },
+    {
         "codigo": "16058",
         "nome": "Cribus - Cartão Municipal Criciúma",
         "fornecedor": "Cribus",
         "valor": "5,75",
         "uf": "SC",
         "cidade": "Criciúma"
-    },
-    {
-        "codigo": "2295",
-        "nome": "CSC Santa Cruz do Sul - Cartão Santa Cruz do Sul",
-        "fornecedor": "CSC Santa Cruz do Sul",
-        "valor": "5,80",
-        "uf": "RS",
-        "cidade": "Santa Cruz do Sul"
     },
     {
         "codigo": "5423",
@@ -15947,7 +15955,7 @@
         "codigo": "7100",
         "nome": "Consórcio Bus Mais - Cartão Cosmópolis X Engenheiro Coelho (Linha 608)",
         "fornecedor": "Consórcio Bus Mais",
-        "valor": "7,25",
+        "valor": "7,45",
         "uf": "SP",
         "cidade": "Campinas"
     },
@@ -24211,7 +24219,7 @@
         "codigo": "3406",
         "nome": "Viação Paraty - Cartão Matão X Araraquara",
         "fornecedor": "Viação Paraty - Intermunicipal",
-        "valor": "10,55",
+        "valor": "11,05",
         "uf": "SP",
         "cidade": "Araraquara"
     },
