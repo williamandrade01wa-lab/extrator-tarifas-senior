@@ -5040,22 +5040,6 @@
         "cidade": "Matias Barbosa"
     },
     {
-        "codigo": "1809",
-        "nome": "Sulminas - Cartão Salto / Juncal / Godoi - Rural",
-        "fornecedor": "Max Tour (Sulminas)",
-        "valor": "4,00",
-        "uf": "MG",
-        "cidade": "Extrema"
-    },
-    {
-        "codigo": "1810",
-        "nome": "Sulminas - Cartão Municipal Extrema",
-        "fornecedor": "Max Tour (Sulminas)",
-        "valor": "3,30",
-        "uf": "MG",
-        "cidade": "Extrema"
-    },
-    {
         "codigo": "1074",
         "nome": "Valadarense Mobi Card - Cartão Municipal Governador Valadares",
         "fornecedor": "Mobi Valadarense",
@@ -7523,7 +7507,7 @@
         "codigo": "5417",
         "nome": "Rodotur Turismo - Cartão Goiana X Paulista",
         "fornecedor": "Rodotur Turismo - Novo Sistema",
-        "valor": "13,50",
+        "valor": "15,50",
         "uf": "PE",
         "cidade": "Olinda"
     },
@@ -7547,7 +7531,7 @@
         "codigo": "9273",
         "nome": "Rodotur Turismo - Cartão Goiana X Itaquitinga",
         "fornecedor": "Rodotur Turismo - Novo Sistema",
-        "valor": "6,00",
+        "valor": "8,00",
         "uf": "PE",
         "cidade": "Olinda"
     },
@@ -7555,7 +7539,7 @@
         "codigo": "9753",
         "nome": "Rodotur Turismo - Cartão Abreu e Lima X Goiana",
         "fornecedor": "Rodotur Turismo - Novo Sistema",
-        "valor": "11,00",
+        "valor": "12,50",
         "uf": "PE",
         "cidade": "Olinda"
     },
@@ -7563,7 +7547,7 @@
         "codigo": "10885",
         "nome": "Rodotur Turismo - Cartão Goiana X Goiana",
         "fornecedor": "Rodotur Turismo - Novo Sistema",
-        "valor": "4,50",
+        "valor": "5,00",
         "uf": "PE",
         "cidade": "Olinda"
     },
@@ -7571,7 +7555,7 @@
         "codigo": "16214",
         "nome": "Rodotur Turismo - Cartão Tejucupapo X Goiana",
         "fornecedor": "Rodotur Turismo - Novo Sistema",
-        "valor": "6,50",
+        "valor": "7,50",
         "uf": "PE",
         "cidade": "Olinda"
     },
@@ -7579,7 +7563,7 @@
         "codigo": "16226",
         "nome": "Rodotur Turismo - Cartão Paulista X Ponta de Pedras",
         "fornecedor": "Rodotur Turismo - Novo Sistema",
-        "valor": "16,50",
+        "valor": "19,00",
         "uf": "PE",
         "cidade": "Olinda"
     },
@@ -7646,6 +7630,14 @@
         "valor": "8,70",
         "uf": "PE",
         "cidade": "Recife"
+    },
+    {
+        "codigo": "19953",
+        "nome": "BRT - Teresina X Monsenhor Gil (Vencimento 40 dias)",
+        "fornecedor": "BRT",
+        "valor": "17,50",
+        "uf": "PI",
+        "cidade": "Teresina"
     },
     {
         "codigo": "1358",
@@ -24099,7 +24091,7 @@
         "codigo": "7961",
         "nome": "Viação Jacareí - Cartão Guararema (Parateí) X Santa Isabel (Artesp)",
         "fornecedor": "Viação Jacareí",
-        "valor": "7,35",
+        "valor": "7,45",
         "uf": "SP",
         "cidade": "Jacareí"
     },

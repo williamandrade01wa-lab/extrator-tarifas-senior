@@ -629,8 +629,6 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 529;Expresso Valônia - Cartão Municipal Itajubá;Expresso Valônia;3,90;5;10;MG;Itajubá;23/08/2023
 2948;Fabri Fácil - Cartão Municipal Coronel Fabriciano;Fabri Fácil;5,80;5;10;MG;Coronel Fabriciano;06/07/2026
 15503;Fernando Turismo - Cartão Municipal Matias Barbosa;Fernando Turismo - Eletrônico;4,25;5;10;MG;Matias Barbosa;01/09/2025
-1809;Sulminas - Cartão Salto / Juncal / Godoi - Rural;Max Tour (Sulminas);4,00;5;10;MG;Extrema;12/03/2019
-1810;Sulminas - Cartão Municipal Extrema;Max Tour (Sulminas);3,30;5;10;MG;Extrema;12/03/2019
 1074;Valadarense Mobi Card - Cartão Municipal Governador Valadares;Mobi Valadarense;5,31;5;10;MG;Governador Valadares;20/07/2026
 1075;Valadarense Mobi Card - Cartão Baguari X Intermunicipal;Mobi Valadarense;5,75;5;10;MG;Governador Valadares;20/07/2026
 1078;Valadarense Mobi Card - Cartão Frei Inocêncio X Intermunicipal;Mobi Valadarense;14,50;5;10;MG;Governador Valadares;17/09/2025
@@ -939,14 +937,14 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 16030;Expresso 1002 - Cartão Recife X São Lourenço da Mata;Expresso 1002;8,00;5;10;PE;Jaboatão dos Guararapes;17/07/2026
 19765;Expresso 1002 - Cartão Recife X Tracunhaém;Expresso 1002;21,50;5;10;PE;Jaboatão dos Guararapes;17/07/2026
 5416;Rodotur Turismo - Cartão Goiana X Igarassu;Rodotur Turismo - Novo Sistema;11,00;5;10;PE;Olinda;30/11/2026
-5417;Rodotur Turismo - Cartão Goiana X Paulista;Rodotur Turismo - Novo Sistema;13,50;5;10;PE;Olinda;17/07/2026
+5417;Rodotur Turismo - Cartão Goiana X Paulista;Rodotur Turismo - Novo Sistema;15,50;5;10;PE;Olinda;07/12/2026
 5418;Rodotur Turismo - Cartão Goiana X Recife;Rodotur Turismo - Novo Sistema;20,00;5;10;PE;Olinda;30/11/2026
 9045;Rodotur Turismo - Cartão Igarassu X Ponta de Pedra;Rodotur Turismo - Novo Sistema;15,00;5;10;PE;Olinda;19/11/2026
-9273;Rodotur Turismo - Cartão Goiana X Itaquitinga;Rodotur Turismo - Novo Sistema;6,00;5;10;PE;Olinda;07/12/2023
-9753;Rodotur Turismo - Cartão Abreu e Lima X Goiana;Rodotur Turismo - Novo Sistema;11,00;5;10;PE;Olinda;17/07/2026
-10885;Rodotur Turismo - Cartão Goiana X Goiana;Rodotur Turismo - Novo Sistema;4,50;5;10;PE;Olinda;17/07/2026
-16214;Rodotur Turismo - Cartão Tejucupapo X Goiana;Rodotur Turismo - Novo Sistema;6,50;5;10;PE;Olinda;17/07/2026
-16226;Rodotur Turismo - Cartão Paulista X Ponta de Pedras;Rodotur Turismo - Novo Sistema;16,50;5;10;PE;Olinda;17/07/2026
+9273;Rodotur Turismo - Cartão Goiana X Itaquitinga;Rodotur Turismo - Novo Sistema;8,00;5;10;PE;Olinda;07/12/2026
+9753;Rodotur Turismo - Cartão Abreu e Lima X Goiana;Rodotur Turismo - Novo Sistema;12,50;5;10;PE;Olinda;07/12/2026
+10885;Rodotur Turismo - Cartão Goiana X Goiana;Rodotur Turismo - Novo Sistema;5,00;5;10;PE;Olinda;07/12/2026
+16214;Rodotur Turismo - Cartão Tejucupapo X Goiana;Rodotur Turismo - Novo Sistema;7,50;5;10;PE;Olinda;07/12/2026
+16226;Rodotur Turismo - Cartão Paulista X Ponta de Pedras;Rodotur Turismo - Novo Sistema;19,00;5;10;PE;Olinda;07/12/2026
 490;SETRANS Vem Grande Recife - Cartão SETRANS - Vem Grande Recife;SETRANS - Vem Grande Recife;0,01;5;10;PE;Recife;01/01/2000
 2921;SETRANS Vem Grande Recife - Cartão Metrô Unitário;SETRANS - Vem Grande Recife;4,25;5;10;PE;Recife;05/01/2020
 2567;SETRANS Vem Grande Recife - Cartão Recife Municipal (Tarifa A);SETRANS Vem Grande Recife;4,50;5;10;PE;Recife;03/02/2026
@@ -955,6 +953,7 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 2917;SETRANS Vem Grande Recife - Cartão Candeias (Opcional);SETRANS Vem Grande Recife;8,70;5;10;PE;Recife;03/02/2026
 2924;SETRANS Vem Grande Recife - Cartão Recife Municipal (Tarifa G);SETRANS Vem Grande Recife;3,00;5;10;PE;Recife;03/02/2026
 8865;SETRANS Vem Grande Recife - Cartão 214 – UR-02/Ibura (opcional);SETRANS Vem Grande Recife;8,70;5;10;PE;Recife;03/02/2026
+19953;BRT - Teresina X Monsenhor Gil (Vencimento 40 dias);BRT;17,50;5;10;PI;Teresina;08/12/2026
 1358;Setut - Cartão Setut Urbano Teresina;Setut;4,00;5;10;PI;Teresina;03/02/2020
 15995;Araucária - Cartão Angélica X Guadalupe;Araucária;5,90;5;10;PR;Araucária;17/06/2026
 15997;Campo Largo - Cartão Terminal Campo Largo X Estação Ferrari;Campo Largo;5,90;5;10;PR;Campo Largo;17/06/2026
@@ -3011,7 +3010,7 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 7873;Viação Jacareí - Cartão Mogi das Cruzes X Guararema (Lambarí) (Artesp);Viação Jacareí;9,05;5;10;SP;Jacareí;17/07/2026
 7876;Viação Jacareí - Cartão Jacareí X Santa Isabel (Artesp);Viação Jacareí;10,50;5;10;SP;Jacareí;17/07/2026
 7877;Viação Jacareí - Cartão Santa Isabel X Igaratá (Artesp);Viação Jacareí;7,95;5;10;SP;Jacareí;17/07/2026
-7961;Viação Jacareí - Cartão Guararema (Parateí) X Santa Isabel (Artesp);Viação Jacareí;7,35;5;10;SP;Jacareí;17/07/2026
+7961;Viação Jacareí - Cartão Guararema (Parateí) X Santa Isabel (Artesp);Viação Jacareí;7,45;5;10;SP;Jacareí;08/12/2026
 8104;Viação Jacareí - Cartão Igr. Remédios X Mogi das Cruzes (Artesp);Viação Jacareí;9,95;5;10;SP;Jacareí;26/01/2024
 8107;Viação Jacareí - Cartão Guararema X São Silvestre (Artesp);Viação Jacareí;7,60;5;10;SP;Jacareí;17/07/2026
 8108;Viação Jacareí - Cartão São Silvestre X Mogi das Cruzes (Artesp);Viação Jacareí;13,50;5;10;SP;Jacareí;17/07/2026
