@@ -5040,6 +5040,22 @@
         "cidade": "Matias Barbosa"
     },
     {
+        "codigo": "16031",
+        "nome": "Max Tour - Cartão Salto / Juncal / Godoi - Rural",
+        "fornecedor": "Max Tour - QR-Code - PIX",
+        "valor": "4,00",
+        "uf": "MG",
+        "cidade": "Extrema"
+    },
+    {
+        "codigo": "19533",
+        "nome": "Max Tour - Cartão Municipal Extrema",
+        "fornecedor": "Max Tour - QR-Code - PIX",
+        "valor": "3,30",
+        "uf": "MG",
+        "cidade": "Extrema"
+    },
+    {
         "codigo": "1074",
         "nome": "Valadarense Mobi Card - Cartão Municipal Governador Valadares",
         "fornecedor": "Mobi Valadarense",
@@ -25670,6 +25686,14 @@
         "valor": "7,50",
         "uf": "TO",
         "cidade": "Porto Nacional"
+    },
+    {
+        "codigo": "16018",
+        "nome": "Linhas Amarelas - Cartão Porto Nacional X Palmas",
+        "fornecedor": "Linhas Amarelas",
+        "valor": "30,00",
+        "uf": "TO",
+        "cidade": "Palmas"
     },
     {
         "codigo": "3849",

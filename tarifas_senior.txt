@@ -629,6 +629,8 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 529;Expresso Valônia - Cartão Municipal Itajubá;Expresso Valônia;3,90;5;10;MG;Itajubá;23/08/2023
 2948;Fabri Fácil - Cartão Municipal Coronel Fabriciano;Fabri Fácil;5,80;5;10;MG;Coronel Fabriciano;06/07/2026
 15503;Fernando Turismo - Cartão Municipal Matias Barbosa;Fernando Turismo - Eletrônico;4,25;5;10;MG;Matias Barbosa;01/09/2025
+16031;Max Tour - Cartão Salto / Juncal / Godoi - Rural;Max Tour - QR-Code - PIX;4,00;5;10;MG;Extrema;08/12/2026
+19533;Max Tour - Cartão Municipal Extrema;Max Tour - QR-Code - PIX;3,30;5;10;MG;Extrema;08/12/2026
 1074;Valadarense Mobi Card - Cartão Municipal Governador Valadares;Mobi Valadarense;5,31;5;10;MG;Governador Valadares;20/07/2026
 1075;Valadarense Mobi Card - Cartão Baguari X Intermunicipal;Mobi Valadarense;5,75;5;10;MG;Governador Valadares;20/07/2026
 1078;Valadarense Mobi Card - Cartão Frei Inocêncio X Intermunicipal;Mobi Valadarense;14,50;5;10;MG;Governador Valadares;17/09/2025
@@ -3208,6 +3210,7 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 10173;Viva Pinda - Cartão Municipal Pindamonhangaba;Viva Pinda - Novo Sistema;4,50;5;10;SP;Pindamonhangaba;20/09/2023
 19806;VUG - Cartão Municipal Bebedouro;VUG Bebedouro - Eletrônico;5,00;5;10;SP;Bebedouro;05/08/2026
 15661;Expresso Miracema - Cartão Municipal Luzimangues;Expresso Miracema;7,50;5;10;TO;Porto Nacional;30/12/2025
+16018;Linhas Amarelas - Cartão Porto Nacional X Palmas;Linhas Amarelas;30,00;5;10;TO;Palmas;08/12/2026
 3849;Passaredo Araguaína - Cartão BEM Araguaína Urbano;Passaredo - Araguaína;3,75;5;10;TO;Araguaina;10/03/2019
 15713;Sou - Palmas - Cartão Municipal Palmas;Sou - Palmas;4,85;5;10;TO;Palmas;09/05/2025
 7024;Tocantinese - Palmas X Paraíso;Tocantinense Transportes;27,00;5;10;TO;Palmas;19/12/2024
