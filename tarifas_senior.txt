@@ -363,7 +363,7 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 19509;Buse (QR-Code) - Cartão Borda da Mata X Pouso Alegre;Buse - QR-Code - Saritur;12,90;5;10;MG;Belo Horizonte;12/02/2026
 19897;Buse (QR-Code) - Cartão São Francisco de Paula X Oliveira;Buse - QR-Code - Saritur;11,30;5;10;MG;Belo Horizonte;02/10/2026
 2634;Buse - Varginha - Cartão Urbano Varginha;Buse - Varginha;5,00;5;10;MG;Varginha;17/03/2023
-6256;CAF Transportes e Utilidades Eireli - Cartão Municipal Araguari;CAF Transportes;4,30;5;10;MG;Araguarí;16/08/2022
+6256;CAF Transportes e Utilidades Eireli - Cartão Municipal Araguari;CAF Transportes;1,00;5;10;MG;Araguarí;10/12/2026
 8276;Caf Transportes Passos - Cartão Municipal Passos;Caf Transportes Passos;3,90;5;10;MG;Passos;08/07/2022
 6652;Cidade das Rosas - Cartão Municipal Barbacena;Cidade das Rosas;4,46;5;10;MG;Barbacena;05/11/2025
 5812;Cidade Paraíso - Cartão Urbano Patrocinio;Cidade Paraíso;2,45;5;10;MG;Patrocínio;05/01/2026
@@ -1019,7 +1019,7 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 15990;Santo Ângelo - Cartão Colombo X Cic;Santo Ângelo;5,90;5;10;SP;Colombo;17/06/2026
 15996;São Bento - Agudos do Sul - Cartão Fazenda X Agudos do Sul;São Bento - Agudos do Sul;6,50;5;10;SP;Agudos do Sul;19/08/2025
 16001;São Braz - Cartão Campo Novo X Santa Felicidade;São Braz;5,90;5;10;PR;Campo Magro;17/06/2026
-15992;São José - São José dos Pinhais - Cartão Quississana X Guadalupe;São José - São José dos Pinhais;5,90;5;10;SP;São José dos Pinhais;17/06/2026
+15992;São José - São José dos Pinhais - Cartão Quississana X Guadalupe;São José - Metrocard;5,90;5;10;SP;São José dos Pinhais;17/06/2026
 8233;Sorrido de Toledo - Cartão São José X Toledo (Seccionado);Sorriso de Toledo - Metropolitano;9,30;5;10;PR;Toledo;19/05/2026
 19943;Sorrido de Toledo - Cartão Ouro Verde do Oeste X Toledo;Sorriso de Toledo - Metropolitano;6,85;5;10;PR;Toledo;02/12/2026
 19944;Sorrido de Toledo - Cartão São José das Palmeiras X Toledo;Sorriso de Toledo - Metropolitano;9,80;5;10;PR;Toledo;02/12/2026
@@ -1619,7 +1619,7 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 5354;Coletivo Caçador - Cartão Sempre Interior de Caçador;Coletivo Caçador;5,60;5;10;SC;Caçador;13/11/2023
 16019;Coletivo Santa Cruz - Santa Catarina - Cartão Municipal Três Barras;Coletivo Santa Cruz - Santa Catarina;5,00;5;10;SC;Canoinhas;15/01/2026
 19614;Coletivo Santa Cruz - Santa Catarina - Cartão Canoinhas X Três Barras;Coletivo Santa Cruz - Santa Catarina;7,05;5;10;SC;Canoinhas;28/04/2026
-16191;Coletivos Rainha - Cartão Municipal São Bento do Sul;Coletivos Rainha - Eletrônico;5,30;5;10;SC;São Bento do Sul;16/10/2025
+16191;Coletivos Rainha - Cartão Municipal São Bento do Sul;Coletivos Rainha - Eletrônico;6,90;5;10;SC;São Bento do Sul;10/12/2026
 19486;Coletivos Rainha - Cartão São Bento X Rio Negrinho;Coletivos Rainha - Eletrônico;9,25;5;10;SC;São Bento do Sul;23/01/2026
 15823;Coleurb Imbituba - Cartão Municipal Imbituba;Coleurb - Imbituba;3,00;5;10;SC;Imbituba;24/06/2025
 8307;Empresa Volkmann - Cartão Blumenau X Testo Central;Empresa Volkmann;6,50;5;10;SC;Pomerode;09/10/2025

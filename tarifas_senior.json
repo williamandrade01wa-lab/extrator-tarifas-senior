@@ -2915,7 +2915,7 @@
         "codigo": "6256",
         "nome": "CAF Transportes e Utilidades Eireli - Cartão Municipal Araguari",
         "fornecedor": "CAF Transportes",
-        "valor": "4,30",
+        "valor": "1,00",
         "uf": "MG",
         "cidade": "Araguarí"
     },
@@ -8162,7 +8162,7 @@
     {
         "codigo": "15992",
         "nome": "São José - São José dos Pinhais - Cartão Quississana X Guadalupe",
-        "fornecedor": "São José - São José dos Pinhais",
+        "fornecedor": "São José - Metrocard",
         "valor": "5,90",
         "uf": "SP",
         "cidade": "São José dos Pinhais"
@@ -12963,7 +12963,7 @@
         "codigo": "16191",
         "nome": "Coletivos Rainha - Cartão Municipal São Bento do Sul",
         "fornecedor": "Coletivos Rainha - Eletrônico",
-        "valor": "5,30",
+        "valor": "6,90",
         "uf": "SC",
         "cidade": "São Bento do Sul"
     },
