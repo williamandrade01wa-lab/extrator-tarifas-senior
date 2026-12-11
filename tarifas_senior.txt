@@ -613,7 +613,7 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 7257;Cooperseltta - Cartão Municipal Sete Lagoas;Cooperseltta;5,45;5;10;MG;Sete Lagoas;02/03/2026
 653;Divpass - Cartão Municipal Divinópolis;Divpass - Novo Sistema;5,50;5;10;MG;Divinópolis;30/04/2026
 8579;Empresa Unida - Cartão Chácara X Juiz de Fora;Empresa Unida;12,15;5;10;MG;Juiz de Fora;26/11/2026
-15645;Empresa Unida - Cartão Visconde de Rio Branco X Ubá;Empresa Unida;12,15;5;10;MG;Juiz de Fora;26/11/2026
+15645;Empresa Unida - Cartão Visconde de Rio Branco X Ubá;Empresa Unida;10,10;5;10;MG;Juiz de Fora;11/12/2026
 16039;Empresa Unida - QR-Code - Cartão Barbacena X Rio Pomba;Empresa Unida - QR-Code;51,50;5;10;MG;Juiz de Fora;26/11/2026
 19819;Empresa Unida - QR-Code - Cartão Astolfo Dutra X Cataguases (Semiurbano);Empresa Unida - QR-Code;10,70;5;10;MG;Juiz de Fora;21/09/2026
 19820;Empresa Unida - QR-Code - Cartão Cataguases X Dona Euzebia;Empresa Unida - QR-Code;10,00;5;10;MG;Juiz de Fora;26/11/2026
@@ -763,7 +763,7 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 19545;Via Ouro Coletivos - Cartão Jardim Canadá X Santa Rita;Via Ouro Coletivos;2,00;5;10;MG;Nova Lima;16/03/2026
 15916;Viação Avanti - Cartão Municipal Três Pontas;Viação Avanti;3,50;5;10;MG;Três Pontas;24/07/2025
 10469;Viação Braulino Intermunicipal - Cartão Carmo do Cajuru X Divinópolis;Viação Braulino - Intermunicipal;6,65;5;10;MG;Divinópolis;06/11/2026
-10470;Viação Braulino Intermunicipal - Cartão Nova Serrana X Perdigão;Viação Braulino - Intermunicipal;6,75;5;10;MG;Divinópolis;03/10/2025
+10470;Viação Braulino Intermunicipal - Cartão Nova Serrana X Perdigão;Viação Braulino - Intermunicipal;7,00;5;10;MG;Divinópolis;11/12/2026
 9725;Viação Cambuí - Cartão Córrego do Bom Jesus X Cambuí;Viação Cambuí Turismo - Novo Sistema;5,40;5;10;MG;Cambuí;17/10/2025
 10803;Viação Cambuí - Cartão Extrema X Bragança;Viação Cambuí Turismo - Novo Sistema;8,00;5;10;MG;Cambuí;09/03/2026
 10804;Viação Cambuí - Cartão Bragança X Extrema;Viação Cambuí Turismo - Novo Sistema;7,50;5;10;MG;Cambuí;09/03/2026
@@ -1273,7 +1273,7 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 15352;Comur - Esteio - Cartão Municipal Esteio;Comur - Esteio;4,00;5;10;RS;Esteio;12/09/2024
 15131;Comur - Cartão Municipal Novo Hamburgo;Comur - Novo Hamburgo;5,20;5;10;RS;Novo Hamburgo;10/06/2024
 16033;Consórcio TC - Santa Cruz do Sul - Cartão Santa Cruz do Sul;Consórcio TC - Santa Cruz do Sul;5,80;5;10;RS;Santa Cruz do Sul;04/12/2026
-16058;Cribus - Cartão Municipal Criciúma;Cribus;5,75;5;10;SC;Criciúma;28/08/2025
+16058;Cribus - Cartão Municipal Criciúma;Cribus;5,25;5;10;SC;Criciúma;11/12/2026
 5423;CTC Bagé - Cartão Bagé Municipal;CTC Bagé;5,50;5;10;RS;Bagé;14/04/2026
 19476;Empresa Vencato - Cartão Porto Alegre X Mariana Pimentel;Empresa Vencato;36,55;5;10;RS;Porto Alegre;16/01/2026
 3920;Expresso Assur - Cartão Guaíba Urbano;Expresso Assur;5,00;5;10;RS;Guaiba;20/04/2026
@@ -2516,8 +2516,8 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 9323;Mov Paulínia - Cartão Municipal Paulínia;Mov Paulínia;1,00;5;10;SP;Paulínia;17/02/2022
 8410;Rápido Sumaré Vinhedo - Cartão Urbano Vinhedo;Mov Vinhedo;6,00;5;10;SP;Vinhedo;03/01/2025
 19919;Rápido Sumaré Vinhedo;Mov Vinhedo (Coleta);6,00;5;10;SP;Vinhedo;10/11/2026
-805;Nossa Senhora de Fátima Auto Ônibus - Cartão Bragança Paulista X Tuiuti (Linhas 210 e 215);Nossa Senhora de Fátima Auto Ônibus;8,60;5;10;SP;Bragança Paulista;07/07/2025
-806;Nossa Senhora de Fátima Auto Ônibus - Cartão Bragança Paulista X Vargem (Linha 208);Nossa Senhora de Fátima Auto Ônibus;9,25;5;10;SP;Bragança Paulista;07/07/2025
+805;Nossa Senhora de Fátima Auto Ônibus - Cartão Bragança Paulista X Tuiuti (Linhas 210 e 215);Nossa Senhora de Fátima Auto Ônibus;9,00;5;10;SP;Bragança Paulista;11/12/2026
+806;Nossa Senhora de Fátima Auto Ônibus - Cartão Bragança Paulista X Vargem (Linha 208);Nossa Senhora de Fátima Auto Ônibus;9,75;5;10;SP;Bragança Paulista;11/12/2026
 2856;Nossa Senhora de Fátima Auto Ônibus - Cartão Bragança Paulista X Vargem (Bairro Guaraiuva linha 206);Nossa Senhora de Fátima Auto Ônibus;9,25;5;10;SP;Bragança Paulista;07/07/2025
 2858;Nossa Senhora de Fátima Auto Ônibus - Cartão Bragança Paulista X Vargem (Bairro Anhumas linha 203);Nossa Senhora de Fátima Auto Ônibus;8,60;5;10;SP;Bragança Paulista;07/07/2025
 10178;Oceano - QR-Code - Cartão Municipal Guaratinguetá;Oceano - QR-Code;5,50;5;10;SP;Guaratinguetá;10/02/2025

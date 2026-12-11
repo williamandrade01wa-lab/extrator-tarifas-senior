@@ -4915,7 +4915,7 @@
         "codigo": "15645",
         "nome": "Empresa Unida - Cartão Visconde de Rio Branco X Ubá",
         "fornecedor": "Empresa Unida",
-        "valor": "12,15",
+        "valor": "10,10",
         "uf": "MG",
         "cidade": "Juiz de Fora"
     },
@@ -6115,7 +6115,7 @@
         "codigo": "10470",
         "nome": "Viação Braulino Intermunicipal - Cartão Nova Serrana X Perdigão",
         "fornecedor": "Viação Braulino - Intermunicipal",
-        "valor": "6,75",
+        "valor": "7,00",
         "uf": "MG",
         "cidade": "Divinópolis"
     },
@@ -10195,7 +10195,7 @@
         "codigo": "16058",
         "nome": "Cribus - Cartão Municipal Criciúma",
         "fornecedor": "Cribus",
-        "valor": "5,75",
+        "valor": "5,25",
         "uf": "SC",
         "cidade": "Criciúma"
     },
@@ -20139,7 +20139,7 @@
         "codigo": "805",
         "nome": "Nossa Senhora de Fátima Auto Ônibus - Cartão Bragança Paulista X Tuiuti (Linhas 210 e 215)",
         "fornecedor": "Nossa Senhora de Fátima Auto Ônibus",
-        "valor": "8,60",
+        "valor": "9,00",
         "uf": "SP",
         "cidade": "Bragança Paulista"
     },
@@ -20147,7 +20147,7 @@
         "codigo": "806",
         "nome": "Nossa Senhora de Fátima Auto Ônibus - Cartão Bragança Paulista X Vargem (Linha 208)",
         "fornecedor": "Nossa Senhora de Fátima Auto Ônibus",
-        "valor": "9,25",
+        "valor": "9,75",
         "uf": "SP",
         "cidade": "Bragança Paulista"
     },
