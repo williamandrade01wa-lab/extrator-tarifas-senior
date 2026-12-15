@@ -5067,7 +5067,7 @@
         "codigo": "1075",
         "nome": "Valadarense Mobi Card - Cartão Baguari X Intermunicipal",
         "fornecedor": "Mobi Valadarense",
-        "valor": "5,75",
+        "valor": "6,40",
         "uf": "MG",
         "cidade": "Governador Valadares"
     },
@@ -5075,7 +5075,7 @@
         "codigo": "1078",
         "nome": "Valadarense Mobi Card - Cartão Frei Inocêncio X Intermunicipal",
         "fornecedor": "Mobi Valadarense",
-        "valor": "14,50",
+        "valor": "15,50",
         "uf": "MG",
         "cidade": "Governador Valadares"
     },
@@ -5083,7 +5083,7 @@
         "codigo": "1080",
         "nome": "Valadarense Mobi Card - Cartão Chonin de Cima e Chonin de Baixo X Intermunicipal",
         "fornecedor": "Mobi Valadarense",
-        "valor": "9,40",
+        "valor": "10,80",
         "uf": "MG",
         "cidade": "Governador Valadares"
     },
@@ -6940,6 +6940,22 @@
         "nome": "Viação São José - QR-Code - Cartão Cuité X Nova Floresta",
         "fornecedor": "Viação São José - QR-Code",
         "valor": "4,70",
+        "uf": "PB",
+        "cidade": "Campina Grande"
+    },
+    {
+        "codigo": "19958",
+        "nome": "Viação São José - QR-Code - Cartão Esperança X Areia",
+        "fornecedor": "Viação São José - QR-Code",
+        "valor": "9,00",
+        "uf": "PB",
+        "cidade": "Campina Grande"
+    },
+    {
+        "codigo": "19959",
+        "nome": "Viação São José - QR-Code - Cartão Areia X Esperança",
+        "fornecedor": "Viação São José - QR-Code",
+        "valor": "9,00",
         "uf": "PB",
         "cidade": "Campina Grande"
     },
@@ -12616,6 +12632,22 @@
         "cidade": "Porto Alegre"
     },
     {
+        "codigo": "19954",
+        "nome": "Viação Ouro e Prata - Cartão Torres X Três Cachoeiras (semidireto) (sem seguro)",
+        "fornecedor": "Viação Ouro e Prata - QR-Code",
+        "valor": "12,56",
+        "uf": "RS",
+        "cidade": "Porto Alegre"
+    },
+    {
+        "codigo": "19955",
+        "nome": "Viação Ouro e Prata - Cartão Três Cachoeiras X Torres (semidireto) (sem seguro)",
+        "fornecedor": "Viação Ouro e Prata - QR-Code",
+        "valor": "12,60",
+        "uf": "RS",
+        "cidade": "Porto Alegre"
+    },
+    {
         "codigo": "15868",
         "nome": "Viação Santa Clara - Campo Bom - Cartão Municipal Campo Bom",
         "fornecedor": "Viação Santa Clara - Campo Bom",
@@ -13182,14 +13214,6 @@
         "valor": "9,50",
         "uf": "SC",
         "cidade": "Laguna"
-    },
-    {
-        "codigo": "15074",
-        "nome": "Melissa - Navegantes - Cartão Municipal Navegantes",
-        "fornecedor": "Melissa - Navegantes",
-        "valor": "3,85",
-        "uf": "SC",
-        "cidade": "Navegantes"
     },
     {
         "codigo": "3843",
@@ -18300,6 +18324,22 @@
         "nome": "Expresso de Prata - Cartão Presidente Alves X Bauru",
         "fornecedor": "Expresso de Prata - Eletrônico",
         "valor": "18,55",
+        "uf": "SP",
+        "cidade": "Bauru"
+    },
+    {
+        "codigo": "19956",
+        "nome": "Expresso de Prata - Cartão Pompéia X Marília (Suburbana)",
+        "fornecedor": "Expresso de Prata - Eletrônico",
+        "valor": "10,65",
+        "uf": "SP",
+        "cidade": "Bauru"
+    },
+    {
+        "codigo": "19957",
+        "nome": "Expresso de Prata - Cartão Pompéia X Marília (Suburbana)",
+        "fornecedor": "Expresso de Prata - Eletrônico",
+        "valor": "10,65",
         "uf": "SP",
         "cidade": "Bauru"
     },

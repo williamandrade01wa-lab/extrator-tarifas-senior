@@ -632,9 +632,9 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 16031;Max Tour - Cartão Salto / Juncal / Godoi - Rural;Max Tour - QR-Code - PIX;4,00;5;10;MG;Extrema;08/12/2026
 19533;Max Tour - Cartão Municipal Extrema;Max Tour - QR-Code - PIX;3,30;5;10;MG;Extrema;08/12/2026
 1074;Valadarense Mobi Card - Cartão Municipal Governador Valadares;Mobi Valadarense;5,31;5;10;MG;Governador Valadares;20/07/2026
-1075;Valadarense Mobi Card - Cartão Baguari X Intermunicipal;Mobi Valadarense;5,75;5;10;MG;Governador Valadares;20/07/2026
-1078;Valadarense Mobi Card - Cartão Frei Inocêncio X Intermunicipal;Mobi Valadarense;14,50;5;10;MG;Governador Valadares;17/09/2025
-1080;Valadarense Mobi Card - Cartão Chonin de Cima e Chonin de Baixo X Intermunicipal;Mobi Valadarense;9,40;5;10;MG;Governador Valadares;20/07/2026
+1075;Valadarense Mobi Card - Cartão Baguari X Intermunicipal;Mobi Valadarense;6,40;5;10;MG;Governador Valadares;15/12/2026
+1078;Valadarense Mobi Card - Cartão Frei Inocêncio X Intermunicipal;Mobi Valadarense;15,50;5;10;MG;Governador Valadares;15/12/2026
+1080;Valadarense Mobi Card - Cartão Chonin de Cima e Chonin de Baixo X Intermunicipal;Mobi Valadarense;10,80;5;10;MG;Governador Valadares;15/12/2026
 1272;Mocbus - Cartão Municipal Montes Claros;Mocbus;4,60;5;10;MG;MONTES CLAROS;06/03/2025
 15719;MocBus Montes Claros (Hipolabor);MocBus Montes Claros (Hipolabor);4,60;5;10;MG;MONTES CLAROS;30/05/2025
 15144;Moov - Juiz de Fora - Cartão Municipal Juiz de Fora;Moov - Juiz de Fora;3,75;5;10;MG;Juiz de Fora;26/06/2024
@@ -867,6 +867,8 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 10919;Viação São José - QR-Code - Cartão Sapé X Guarabira;Viação São José - QR-Code;11,80;5;10;PB;Campina Grande;24/02/2026
 10920;Viação São José - QR-Code - Cartão Nova Floresta X Cuité;Viação São José - QR-Code;4,70;5;10;PB;Campina Grande;24/02/2026
 10921;Viação São José - QR-Code - Cartão Cuité X Nova Floresta;Viação São José - QR-Code;4,70;5;10;PB;Campina Grande;24/02/2026
+19958;Viação São José - QR-Code - Cartão Esperança X Areia;Viação São José - QR-Code;9,00;5;10;PB;Campina Grande;14/12/2026
+19959;Viação São José - QR-Code - Cartão Areia X Esperança;Viação São José - QR-Code;9,00;5;10;PB;Campina Grande;14/12/2026
 15915;Viação Sonho Dourado - Cartão Municipal Santa Rita;Viação Sonho Dourado;6,00;5;10;PB;Santa Rita;06/11/2026
 3954;AETPC - Cartão Municipal Caruaru;AETPC;5,00;5;10;PE;Caruaru;12/06/2026
 19562;AETPC - Cartão Caruaru;AETPC;0,01;5;10;PE;Caruaru;25/03/2026
@@ -1576,6 +1578,8 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 19719;Viação Ouro e Prata - Cartão Xangri-lá X Curumim (com seguro);Viação Ouro e Prata - QR-Code;13,15;5;10;RS;Porto Alegre;22/05/2026
 19908;Viação Ouro e Prata - Cartão Porto Alegre X Tramandaí (semidireto) (sem seguro);Viação Ouro e Prata - QR-Code;64,80;5;10;RS;Porto Alegre;21/10/2026
 19927;Viação Ouro e Prata - Cartão Mariluz X Osório (semi-direto) (sem seguro);Viação Ouro e Prata - QR-Code;15,35;5;10;RS;Porto Alegre;18/11/2026
+19954;Viação Ouro e Prata - Cartão Torres X Três Cachoeiras (semidireto) (sem seguro);Viação Ouro e Prata - QR-Code;12,56;5;10;RS;Porto Alegre;14/12/2026
+19955;Viação Ouro e Prata - Cartão Três Cachoeiras X Torres (semidireto) (sem seguro);Viação Ouro e Prata - QR-Code;12,60;5;10;RS;Porto Alegre;14/12/2026
 15868;Viação Santa Clara - Campo Bom - Cartão Municipal Campo Bom;Viação Santa Clara - Campo Bom;3,90;5;10;RS;Campo Bom;01/07/2025
 2275;Viação Santo Antônio - Cartão Bento Gonçalves - Vino;Viação Santo Antônio;7,90;5;10;RS;Bento Gonçalves;03/06/2025
 9218;Viação Tiaraju - Cartão Santo Ângelo Urbano;Viação Tiaraju;5,00;5;10;RS;Santo Ângelo;02/01/2024
@@ -1647,7 +1651,6 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 9372;Hodierna - Cartão Municipal Concórdia;Hodierna;1,50;5;10;SC;Concórdia;05/05/2025
 5749;Lagunatur - Cartão Laguna Municipal;Lagunatur;6,00;5;10;SC;Laguna;06/01/2025
 19616;Lagunatur - Itapiruba X Laguna;Lagunatur;9,50;5;10;SC;Laguna;28/04/2026
-15074;Melissa - Navegantes - Cartão Municipal Navegantes;Melissa - Navegantes;3,85;5;10;SC;Navegantes;17/05/2024
 3843;Piracicabana Blumenau - Cartão Blumenau Urbano;Piracicabana Blumenau;5,50;5;10;SC;Blumenau;31/01/2025
 5554;Santa Teresinha Videira e Fraiburgo - Cartão Videira Municipal;Santa Teresinha Videira e Fraiburgo;4,50;5;10;SC;Videira;01/09/2026
 6237;Santa Teresinha Videira e Fraiburgo - Cartão Fraiburgo Municipal;Santa Teresinha Videira e Fraiburgo;6,50;5;10;SC;Videira;19/08/2025
@@ -2287,6 +2290,8 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 16198;Expresso de Prata - Cartão Bauru X Piratininga (Rural);Expresso de Prata - Eletrônico;10,35;5;10;SP;Bauru;15/07/2026
 19852;Expresso de Prata - Cartão Bauru X Pederneiras;Expresso de Prata - Eletrônico;12,10;5;10;SP;Bauru;26/08/2026
 19853;Expresso de Prata - Cartão Presidente Alves X Bauru;Expresso de Prata - Eletrônico;18,55;5;10;SP;Bauru;23/09/2026
+19956;Expresso de Prata - Cartão Pompéia X Marília (Suburbana);Expresso de Prata - Eletrônico;10,65;5;10;SP;Bauru;14/12/2026
+19957;Expresso de Prata - Cartão Pompéia X Marília (Suburbana);Expresso de Prata - Eletrônico;10,65;5;10;SP;Bauru;14/12/2026
 10384;Expresso Fênix - Águas de Lindóia - Cartão Municipal Águas de Lindóia;Expresso Fênix - Águas de Lindóia;4,20;5;10;SP;Águas de Lindoia;08/12/2025
 6167;Expresso Fênix - Cartão Pedreira Urbano;Expresso Fênix - Pedreira;2,00;5;10;SP;Pedreira;26/10/2026
 4118;Expresso Itamarati - Cartão São José do Rio Preto X Guapiacu;Expresso Itamarati;7,95;5;10;SP;São José do Rio Preto;03/07/2025
