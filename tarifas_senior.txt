@@ -723,7 +723,7 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 1270;Turi - Sete Lagoas - Cartão Municipal Sete Lagoas;Turi - Sete Lagoas;5,45;5;10;MG;Sete Lagoas;02/03/2026
 8535;Turin Congonhas - Cartão Municipal Congonhas;Turin - Congonhas;3,00;5;10;MG;Congonhas;01/10/2025
 531;Ubertrans - Cartão Municipal Uberlândia;Ubertrans;5,70;5;10;MG;Uberlândia;29/07/2025
-16277;Unimar Transportes - Cartão Residencial Rio Doce;Unimar - Eletrônico;4,95;5;10;MG;Rio Doce;26/11/2025
+16277;Unimar Transportes - Cartão Residencial Rio Doce;Unimar - Eletrônico;4,95;5;10;ES;Linhares;26/11/2025
 3814;Univale - Cartão Ipatinga X Ipaba;Univale;8,45;5;10;MG;Coronel Fabriciano;11/09/2026
 3818;Univale - Cartão Ipatinga X Paraíso;Univale;8,75;5;10;MG;Coronel Fabriciano;11/09/2026
 3819;Univale - Cartão Ipatinga X Coronel Fabriciano;Univale;7,55;5;10;MG;Coronel Fabriciano;11/09/2026
