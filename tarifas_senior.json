@@ -2944,18 +2944,18 @@
         "cidade": "Patrocínio"
     },
     {
-        "codigo": "5338",
-        "nome": "Cisne Itabira - Cartão Sabará X Belo Horizonte",
-        "fornecedor": "Cisne - Itabira",
-        "valor": "4,00",
+        "codigo": "19957",
+        "nome": "Cisne Itabira - Cartão Municipal Itabira",
+        "fornecedor": "Cisne Itabira - Novo Sistema",
+        "valor": "7,50",
         "uf": "MG",
         "cidade": "Itabira"
     },
     {
-        "codigo": "5337",
-        "nome": "Cisne Itabira - Cartão Municipal Itabira",
-        "fornecedor": "Cisne Itabira",
-        "valor": "7,50",
+        "codigo": "19966",
+        "nome": "Cisne Itabira - Cartão Sabará X Belo Horizonte",
+        "fornecedor": "Cisne Itabira - Novo Sistema",
+        "valor": "4,00",
         "uf": "MG",
         "cidade": "Itabira"
     },
@@ -18329,14 +18329,6 @@
     },
     {
         "codigo": "19956",
-        "nome": "Expresso de Prata - Cartão Pompéia X Marília (Suburbana)",
-        "fornecedor": "Expresso de Prata - Eletrônico",
-        "valor": "10,65",
-        "uf": "SP",
-        "cidade": "Bauru"
-    },
-    {
-        "codigo": "19957",
         "nome": "Expresso de Prata - Cartão Pompéia X Marília (Suburbana)",
         "fornecedor": "Expresso de Prata - Eletrônico",
         "valor": "10,65",

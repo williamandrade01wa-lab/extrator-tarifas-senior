@@ -367,8 +367,8 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 8276;Caf Transportes Passos - Cartão Municipal Passos;Caf Transportes Passos;3,90;5;10;MG;Passos;08/07/2022
 6652;Cidade das Rosas - Cartão Municipal Barbacena;Cidade das Rosas;4,46;5;10;MG;Barbacena;05/11/2025
 5812;Cidade Paraíso - Cartão Urbano Patrocinio;Cidade Paraíso;2,45;5;10;MG;Patrocínio;05/01/2026
-5338;Cisne Itabira - Cartão Sabará X Belo Horizonte;Cisne - Itabira;4,00;5;10;MG;Itabira;11/04/2018
-5337;Cisne Itabira - Cartão Municipal Itabira;Cisne Itabira;7,50;5;10;MG;Itabira;24/06/2025
+19957;Cisne Itabira - Cartão Municipal Itabira;Cisne Itabira - Novo Sistema;7,50;5;10;MG;Itabira;18/12/2026
+19966;Cisne Itabira - Cartão Sabará X Belo Horizonte;Cisne Itabira - Novo Sistema;4,00;5;10;MG;Itabira;18/12/2026
 4774;Coletivos Muriaeense - Cartão Municipal Muriaé;Coletivos Muriaeense;4,50;5;10;MG;Muriaé;06/08/2025
 9694;Companhia Atual (QR-Code) - Cartão Cristiano Otoni X Conselheiro Lafaiete (Rodoviário);Companhia Atual - QR-Code;11,45;5;10;MG;Belo Horizonte;03/06/2025
 9695;Companhia Atual (QR-Code) - Cartão Cristiano Otoni X Conselheiro Lafaiete (semi urbano);Companhia Atual - QR-Code;8,90;5;10;MG;Belo Horizonte;03/06/2025
@@ -2291,7 +2291,6 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 19852;Expresso de Prata - Cartão Bauru X Pederneiras;Expresso de Prata - Eletrônico;12,10;5;10;SP;Bauru;26/08/2026
 19853;Expresso de Prata - Cartão Presidente Alves X Bauru;Expresso de Prata - Eletrônico;18,55;5;10;SP;Bauru;23/09/2026
 19956;Expresso de Prata - Cartão Pompéia X Marília (Suburbana);Expresso de Prata - Eletrônico;10,65;5;10;SP;Bauru;14/12/2026
-19957;Expresso de Prata - Cartão Pompéia X Marília (Suburbana);Expresso de Prata - Eletrônico;10,65;5;10;SP;Bauru;14/12/2026
 10384;Expresso Fênix - Águas de Lindóia - Cartão Municipal Águas de Lindóia;Expresso Fênix - Águas de Lindóia;4,20;5;10;SP;Águas de Lindoia;08/12/2025
 6167;Expresso Fênix - Cartão Pedreira Urbano;Expresso Fênix - Pedreira;2,00;5;10;SP;Pedreira;26/10/2026
 4118;Expresso Itamarati - Cartão São José do Rio Preto X Guapiacu;Expresso Itamarati;7,95;5;10;SP;São José do Rio Preto;03/07/2025
