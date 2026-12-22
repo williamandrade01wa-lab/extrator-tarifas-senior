@@ -1155,7 +1155,7 @@
         "codigo": "6155",
         "nome": "Sindiônibus - Juazeiro - Cartão Intermunicipal Juazeiro (Cariri)",
         "fornecedor": "Sindiônibus - Juazeiro",
-        "valor": "4,65",
+        "valor": "5,05",
         "uf": "CE",
         "cidade": "Fortaleza"
     },
@@ -1163,7 +1163,7 @@
         "codigo": "6593",
         "nome": "Sindiônibus - Juazeiro - Cartão Missão Velha Juazeiro (Cariri)",
         "fornecedor": "Sindiônibus - Juazeiro",
-        "valor": "8,00",
+        "valor": "9,50",
         "uf": "CE",
         "cidade": "Fortaleza"
     },
@@ -5107,7 +5107,7 @@
         "codigo": "15144",
         "nome": "Moov - Juiz de Fora - Cartão Municipal Juiz de Fora",
         "fornecedor": "Moov - Juiz de Fora",
-        "valor": "3,75",
+        "valor": "6,00",
         "uf": "MG",
         "cidade": "Juiz de Fora"
     },
@@ -6436,6 +6436,14 @@
         "nome": "Viação São Cristóvão - Cartão Lavras X Ijaci (Macaia)",
         "fornecedor": "Viação São Cristóvão - Eletrônico",
         "valor": "6,75",
+        "uf": "MG",
+        "cidade": "Divinópolis"
+    },
+    {
+        "codigo": "19920",
+        "nome": "Viação São Cristóvão - Cartão Divinópolis X São Sebastião do Oeste",
+        "fornecedor": "Viação São Cristóvão - Eletrônico",
+        "valor": "11,70",
         "uf": "MG",
         "cidade": "Divinópolis"
     },
@@ -9931,7 +9939,7 @@
         "codigo": "15852",
         "nome": "J L Turismo - Municipal Candeias do Jamari",
         "fornecedor": "J L Turismo",
-        "valor": "5,30",
+        "valor": "6,05",
         "uf": "RO",
         "cidade": "Candeias do Jamari"
     },
@@ -13014,6 +13022,38 @@
         "valor": "3,00",
         "uf": "SC",
         "cidade": "Imbituba"
+    },
+    {
+        "codigo": "16022",
+        "nome": "Empresa de Navegação - Cartão Travessia Navegantes Itajaí (Bicicleta)",
+        "fornecedor": "Empresa de Navegação - PIX",
+        "valor": "10,15",
+        "uf": "SC",
+        "cidade": "Navegantes"
+    },
+    {
+        "codigo": "16278",
+        "nome": "Empresa de Navegação - Cartão Travessia Navegantes Itajaí (Pedestre)",
+        "fornecedor": "Empresa de Navegação - PIX",
+        "valor": "2,00",
+        "uf": "SC",
+        "cidade": "Navegantes"
+    },
+    {
+        "codigo": "19967",
+        "nome": "Empresa de Navegação - Cartão Travessia Navegantes Itajaí (Balsa)",
+        "fornecedor": "Empresa de Navegação - PIX",
+        "valor": "10,15",
+        "uf": "SC",
+        "cidade": "Navegantes"
+    },
+    {
+        "codigo": "19968",
+        "nome": "Empresa de Navegação - Cartão Travessia Navegantes Itajaí (Moto)",
+        "fornecedor": "Empresa de Navegação - PIX",
+        "valor": "3,20",
+        "uf": "SC",
+        "cidade": "Navegantes"
     },
     {
         "codigo": "8307",

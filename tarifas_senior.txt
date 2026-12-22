@@ -143,8 +143,8 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 19948;Meupasse - Cartão Fortaleza X Itaitinga;Meupasse - QR-Code;8,50;5;10;CE;Pacajus;03/12/2026
 19949;Meupasse - Cartão Aquiraz X Porto das Dunas;Meupasse - QR-Code;4,50;5;10;CE;Pacajus;03/12/2026
 6154;Sindiônibus - Juazeiro - Cartão Municipal Juazeiro (Cariri);Sindiônibus - Juazeiro;3,00;5;10;CE;Fortaleza;28/06/2023
-6155;Sindiônibus - Juazeiro - Cartão Intermunicipal Juazeiro (Cariri);Sindiônibus - Juazeiro;4,65;5;10;CE;Fortaleza;06/01/2026
-6593;Sindiônibus - Juazeiro - Cartão Missão Velha Juazeiro (Cariri);Sindiônibus - Juazeiro;8,00;5;10;CE;Fortaleza;15/04/2024
+6155;Sindiônibus - Juazeiro - Cartão Intermunicipal Juazeiro (Cariri);Sindiônibus - Juazeiro;5,05;5;10;CE;Fortaleza;21/12/2026
+6593;Sindiônibus - Juazeiro - Cartão Missão Velha Juazeiro (Cariri);Sindiônibus - Juazeiro;9,50;5;10;CE;Fortaleza;21/12/2026
 19736;Sindiônibus - Juazeiro - Cartão Juazeiro (Cariri);Sindiônibus - Juazeiro;0,01;5;10;CE;Fortaleza;11/06/2026
 2651;Sindiônibus - Maracanaú - Cartão Urbana Maracanaú - Tipo G;Sindiônibus - Maracanau;3,67;5;10;CE;Fortaleza;08/09/2025
 19737;Sindiônibus - Maracanaú - Cartão Maracanaú;Sindiônibus - Maracanaú;0,01;5;10;CE;Fortaleza;11/06/2026
@@ -637,7 +637,7 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 1080;Valadarense Mobi Card - Cartão Chonin de Cima e Chonin de Baixo X Intermunicipal;Mobi Valadarense;10,80;5;10;MG;Governador Valadares;15/12/2026
 1272;Mocbus - Cartão Municipal Montes Claros;Mocbus;4,60;5;10;MG;MONTES CLAROS;06/03/2025
 15719;MocBus Montes Claros (Hipolabor);MocBus Montes Claros (Hipolabor);4,60;5;10;MG;MONTES CLAROS;30/05/2025
-15144;Moov - Juiz de Fora - Cartão Municipal Juiz de Fora;Moov - Juiz de Fora;3,75;5;10;MG;Juiz de Fora;26/06/2024
+15144;Moov - Juiz de Fora - Cartão Municipal Juiz de Fora;Moov - Juiz de Fora;6,00;5;10;MG;Juiz de Fora;21/12/2026
 15716;Moov - Pouso Alegre - Cartão Municipal Pouso Alegre;Moov - Pouso Alegre;4,00;5;10;MG;Pouso Alegre;06/02/2026
 15717;Moov - Pouso Alegre - Cartão Rural Pouso Alegre;Moov - Pouso Alegre;5,30;5;10;MG;Pouso Alegre;03/03/2026
 19475;Mov Curvelo - Cartão Municipal Curvelo;Mov Curvelo;6,00;5;10;MG;Curvelo;16/01/2026
@@ -804,6 +804,7 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 8387;Viação São Cristóvão - Cartão Lavras X Itumirim;Viação São Cristóvão - Eletrônico;9,75;5;10;MG;Divinópolis;07/10/2025
 8388;Viação São Cristóvão - Cartão Lavras X Perdões;Viação São Cristóvão - Eletrônico;10,70;5;10;MG;Divinópolis;07/10/2025
 8389;Viação São Cristóvão - Cartão Lavras X Ijaci (Macaia);Viação São Cristóvão - Eletrônico;6,75;5;10;MG;Divinópolis;07/10/2025
+19920;Viação São Cristóvão - Cartão Divinópolis X São Sebastião do Oeste;Viação São Cristóvão - Eletrônico;11,70;5;10;MG;Divinópolis;11/11/2026
 5348;Viação São Geraldo - Cartão Uberaba X Delta;Viação São Geraldo;13,50;5;10;MG;Uberaba;09/09/2026
 19624;Viação São Roque - MG - Cartão Cava Grande X Acesita;Viação São Roque - MG;7,20;5;10;MG;Coronel Fabriciano;05/05/2026
 19625;Viação São Roque - MG - Cartão Cava Grande X Fabriciano;Viação São Roque - MG;10,30;5;10;MG;Coronel Fabriciano;05/05/2026
@@ -1240,7 +1241,7 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 15344;Trampolim - Cartão Pirangi X Natal (Linha 24 / Nível 03);Trampolim;6,00;5;10;RN;Natal;20/04/2026
 15673;Trampolim - Cartão Ruy Pereira (Linha 207 / Nível 12);Trampolim;4,00;5;10;RN;Natal;25/04/2025
 15674;Trampolim - Cartão Aeroporto (Linha 208 / Nível 12);Trampolim;4,00;5;10;RN;Natal;25/04/2025
-15852;J L Turismo - Municipal Candeias do Jamari;J L Turismo;5,30;5;10;RO;Candeias do Jamari;27/06/2025
+15852;J L Turismo - Municipal Candeias do Jamari;J L Turismo;6,05;5;10;RO;Candeias do Jamari;21/12/2026
 15762;JTP Transportes - Cartão Municipal Porto Velho;JTP Transportes - Porto Velho - Novo Sistema;3,00;5;10;RO;Porto Velho;12/06/2025
 10904;Boa Vista - Cartão Municipal Boa Vista;Boa Vista;5,50;5;10;RR;Boa Vista;28/03/2024
 9701;Agente de Turismo Santa Cruz - Cartão Zona Rural Pelotas;Agente de Turismo Santa Cruz;6,25;5;10;RS;Pelotas;13/03/2026
@@ -1626,6 +1627,10 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 16191;Coletivos Rainha - Cartão Municipal São Bento do Sul;Coletivos Rainha - Eletrônico;6,90;5;10;SC;São Bento do Sul;10/12/2026
 19486;Coletivos Rainha - Cartão São Bento X Rio Negrinho;Coletivos Rainha - Eletrônico;9,25;5;10;SC;São Bento do Sul;23/01/2026
 15823;Coleurb Imbituba - Cartão Municipal Imbituba;Coleurb - Imbituba;3,00;5;10;SC;Imbituba;24/06/2025
+16022;Empresa de Navegação - Cartão Travessia Navegantes Itajaí (Bicicleta);Empresa de Navegação - PIX;10,15;5;10;SC;Navegantes;21/12/2026
+16278;Empresa de Navegação - Cartão Travessia Navegantes Itajaí (Pedestre);Empresa de Navegação - PIX;2,00;5;10;SC;Navegantes;21/12/2026
+19967;Empresa de Navegação - Cartão Travessia Navegantes Itajaí (Balsa);Empresa de Navegação - PIX;10,15;5;10;SC;Navegantes;21/12/2026
+19968;Empresa de Navegação - Cartão Travessia Navegantes Itajaí (Moto);Empresa de Navegação - PIX;3,20;5;10;SC;Navegantes;21/12/2026
 8307;Empresa Volkmann - Cartão Blumenau X Testo Central;Empresa Volkmann;6,50;5;10;SC;Pomerode;09/10/2025
 8308;Empresa Volkmann - Cartão Pomerode X Blumenau;Empresa Volkmann;8,05;5;10;SC;Pomerode;23/09/2022
 8309;Empresa Volkmann - Cartão Pomerode X Testo Central;Empresa Volkmann;6,50;5;10;SC;Pomerode;09/10/2025
