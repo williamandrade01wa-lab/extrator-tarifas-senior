@@ -1627,10 +1627,9 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 16191;Coletivos Rainha - Cartão Municipal São Bento do Sul;Coletivos Rainha - Eletrônico;6,90;5;10;SC;São Bento do Sul;10/12/2026
 19486;Coletivos Rainha - Cartão São Bento X Rio Negrinho;Coletivos Rainha - Eletrônico;9,25;5;10;SC;São Bento do Sul;23/01/2026
 15823;Coleurb Imbituba - Cartão Municipal Imbituba;Coleurb - Imbituba;3,00;5;10;SC;Imbituba;24/06/2025
-16022;Empresa de Navegação - Cartão Travessia Navegantes Itajaí (Bicicleta);Empresa de Navegação - PIX;10,15;5;10;SC;Navegantes;21/12/2026
-16278;Empresa de Navegação - Cartão Travessia Navegantes Itajaí (Pedestre);Empresa de Navegação - PIX;2,00;5;10;SC;Navegantes;21/12/2026
-19967;Empresa de Navegação - Cartão Travessia Navegantes Itajaí (Balsa);Empresa de Navegação - PIX;10,15;5;10;SC;Navegantes;21/12/2026
-19968;Empresa de Navegação - Cartão Travessia Navegantes Itajaí (Moto);Empresa de Navegação - PIX;3,20;5;10;SC;Navegantes;21/12/2026
+16022;Empresa de Navegação - Cartão Travessia Navegantes Itajaí (Bicicleta);Empresa de Navegação - QR-Code - PIX;10,15;5;10;SC;Navegantes;21/12/2026
+16278;Empresa de Navegação - Cartão Travessia Navegantes Itajaí (Pedestre);Empresa de Navegação - QR-Code - PIX;2,00;5;10;SC;Navegantes;21/12/2026
+19968;Empresa de Navegação - Cartão Travessia Navegantes Itajaí (Moto);Empresa de Navegação - QR-Code - PIX;3,20;5;10;SC;Navegantes;21/12/2026
 8307;Empresa Volkmann - Cartão Blumenau X Testo Central;Empresa Volkmann;6,50;5;10;SC;Pomerode;09/10/2025
 8308;Empresa Volkmann - Cartão Pomerode X Blumenau;Empresa Volkmann;8,05;5;10;SC;Pomerode;23/09/2022
 8309;Empresa Volkmann - Cartão Pomerode X Testo Central;Empresa Volkmann;6,50;5;10;SC;Pomerode;09/10/2025
@@ -1749,7 +1748,6 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 4882;Viação Verdes Mares - Cartão São Francisco do Sul Urbano;Viação Verdes Mares;6,50;5;10;SC;Santa Catarina;23/04/2026
 19491;Viação Verdes Mares - Cartão Trevo x Divisa;Viação Verdes Mares;1,70;5;10;SC;Santa Catarina;27/01/2026
 19492;Viação Verdes Mares - Cartão Volta Redonda x Itinga;Viação Verdes Mares;5,55;5;10;SC;Santa Catarina;27/01/2026
-19940;Coopersertão - Cartão Itabaiana X Ribeirópolis;Coopersertão;7,80;5;10;SE;Ribeirópolis;01/12/2026
 5318;Coopertalse - Cartão Itaporanga X Aracaju;Coopertalse;6,30;5;10;SE;Aracajú;28/04/2025
 6596;Coopertalse - Cartão Aracaju X Riachuelo;Coopertalse;6,20;5;10;SE;Aracajú;28/04/2025
 7317;Coopertalse - Cartão Laranjeiras X Aracaju;Coopertalse;6,20;5;10;SE;Aracajú;28/04/2025
@@ -2328,7 +2326,7 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 8150;Expresso Itamarati - Cartão Bálsamo X Mirassol;Expresso Itamarati;6,60;5;10;SP;São José do Rio Preto;03/07/2025
 9178;Expresso Itamarati - Cartão Olímpia X Barretos;Expresso Itamarati;12,90;5;10;SP;São José do Rio Preto;03/07/2025
 9662;Expresso Itamarati - Cartão Valentim Gentil X Votuporanga;Expresso Itamarati;7,95;5;10;SP;São José do Rio Preto;03/07/2025
-10729;Expresso Itamarati - Cartão José Bonifácio X São José do Rio Preto;Expresso Itamarati;14,00;5;10;SP;São José do Rio Preto;03/07/2025
+10729;Expresso Itamarati - Cartão José Bonifácio X São José do Rio Preto;Expresso Itamarati;14,60;5;10;SP;São José do Rio Preto;22/12/2026
 10730;Expresso Itamarati - Cartão São José do Rio Preto X Planalto;Expresso Itamarati;23,10;5;10;SP;São José do Rio Preto;03/07/2025
 15177;Expresso Itamarati - Cartão Zacarias X São José do Rio Preto;Expresso Itamarati;25,60;5;10;SP;São José do Rio Preto;03/07/2025
 5631;Expresso Itamarati - Cartão Votuporanga Municipal;Expresso Itamarati - (Votuporanga);4,00;5;10;SP;Votuporanga;28/05/2026
@@ -2966,7 +2964,7 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 9311;Viação Bragança - Cartão Pinhalzinho X Socorro;Viação Bragança;8,60;5;10;SP;Bragança Paulista;07/10/2025
 15212;Viação Bragança - QR-Code - Cartão Bragança Paulista X Pinhalzinho (sem seguro);Viação Bragança - QR-Code - Grupo Vida;17,30;5;10;SP;Santa Rita do Passa Quatro;19/08/2025
 15213;Viação Bragança - QR-Code - Cartão Bragança Paulista X São Paulo (sem seguro);Viação Bragança - QR-Code - Grupo Vida;45,35;5;10;SP;Santa Rita do Passa Quatro;31/08/2026
-15214;Viação Bragança - QR-Code - Cartão São Paulo X Bragança Paulista (com seguro);Viação Bragança - QR-Code - Grupo Vida;50,75;5;10;SP;Santa Rita do Passa Quatro;22/08/2024
+15214;Viação Bragança - QR-Code - Cartão São Paulo X Bragança Paulista (com seguro);Viação Bragança - QR-Code - Grupo Vida;63,38;5;10;SP;Santa Rita do Passa Quatro;22/12/2026
 15215;Viação Bragança - QR-Code - Cartão Lindóia X Socorro (com seguro);Viação Bragança - QR-Code - Grupo Vida;13,44;5;10;SP;Santa Rita do Passa Quatro;22/08/2024
 15216;Viação Bragança - QR-Code - Cartão Lindóia X Socorro (sem seguro);Viação Bragança - QR-Code - Grupo Vida;9,55;5;10;SP;Santa Rita do Passa Quatro;22/08/2024
 15217;Viação Bragança - QR-Code - Cartão Pinhalzinho X São Paulo (Tietê) (sem seguro);Viação Bragança - QR-Code - Grupo Vida;52,75;5;10;SP;Santa Rita do Passa Quatro;19/08/2025

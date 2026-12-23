@@ -13026,7 +13026,7 @@
     {
         "codigo": "16022",
         "nome": "Empresa de Navegação - Cartão Travessia Navegantes Itajaí (Bicicleta)",
-        "fornecedor": "Empresa de Navegação - PIX",
+        "fornecedor": "Empresa de Navegação - QR-Code - PIX",
         "valor": "10,15",
         "uf": "SC",
         "cidade": "Navegantes"
@@ -13034,23 +13034,15 @@
     {
         "codigo": "16278",
         "nome": "Empresa de Navegação - Cartão Travessia Navegantes Itajaí (Pedestre)",
-        "fornecedor": "Empresa de Navegação - PIX",
+        "fornecedor": "Empresa de Navegação - QR-Code - PIX",
         "valor": "2,00",
-        "uf": "SC",
-        "cidade": "Navegantes"
-    },
-    {
-        "codigo": "19967",
-        "nome": "Empresa de Navegação - Cartão Travessia Navegantes Itajaí (Balsa)",
-        "fornecedor": "Empresa de Navegação - PIX",
-        "valor": "10,15",
         "uf": "SC",
         "cidade": "Navegantes"
     },
     {
         "codigo": "19968",
         "nome": "Empresa de Navegação - Cartão Travessia Navegantes Itajaí (Moto)",
-        "fornecedor": "Empresa de Navegação - PIX",
+        "fornecedor": "Empresa de Navegação - QR-Code - PIX",
         "valor": "3,20",
         "uf": "SC",
         "cidade": "Navegantes"
@@ -13998,14 +13990,6 @@
         "valor": "5,55",
         "uf": "SC",
         "cidade": "Santa Catarina"
-    },
-    {
-        "codigo": "19940",
-        "nome": "Coopersertão - Cartão Itabaiana X Ribeirópolis",
-        "fornecedor": "Coopersertão",
-        "valor": "7,80",
-        "uf": "SE",
-        "cidade": "Ribeirópolis"
     },
     {
         "codigo": "5318",
@@ -18635,7 +18619,7 @@
         "codigo": "10729",
         "nome": "Expresso Itamarati - Cartão José Bonifácio X São José do Rio Preto",
         "fornecedor": "Expresso Itamarati",
-        "valor": "14,00",
+        "valor": "14,60",
         "uf": "SP",
         "cidade": "São José do Rio Preto"
     },
@@ -23739,7 +23723,7 @@
         "codigo": "15214",
         "nome": "Viação Bragança - QR-Code - Cartão São Paulo X Bragança Paulista (com seguro)",
         "fornecedor": "Viação Bragança - QR-Code - Grupo Vida",
-        "valor": "50,75",
+        "valor": "63,38",
         "uf": "SP",
         "cidade": "Santa Rita do Passa Quatro"
     },
