@@ -633,7 +633,7 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 19533;Max Tour - Cartão Municipal Extrema;Max Tour - QR-Code - PIX;3,30;5;10;MG;Extrema;08/12/2026
 1074;Valadarense Mobi Card - Cartão Municipal Governador Valadares;Mobi Valadarense;5,31;5;10;MG;Governador Valadares;20/07/2026
 1075;Valadarense Mobi Card - Cartão Baguari X Intermunicipal;Mobi Valadarense;6,40;5;10;MG;Governador Valadares;15/12/2026
-1078;Valadarense Mobi Card - Cartão Frei Inocêncio X Intermunicipal;Mobi Valadarense;15,50;5;10;MG;Governador Valadares;15/12/2026
+1078;Valadarense Mobi Card - Cartão Frei Inocêncio X Intermunicipal;Mobi Valadarense;16,37;5;10;MG;Governador Valadares;28/12/2026
 1080;Valadarense Mobi Card - Cartão Chonin de Cima e Chonin de Baixo X Intermunicipal;Mobi Valadarense;10,80;5;10;MG;Governador Valadares;15/12/2026
 1272;Mocbus - Cartão Municipal Montes Claros;Mocbus;4,60;5;10;MG;MONTES CLAROS;06/03/2025
 15719;MocBus Montes Claros (Hipolabor);MocBus Montes Claros (Hipolabor);4,60;5;10;MG;MONTES CLAROS;30/05/2025
@@ -1289,7 +1289,7 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 8637;Expresso São José - Cartão Cidreira X Balneário Pinhal;Expresso São José;7,40;5;10;RS;Tramandaí;24/08/2026
 8976;Expresso São José - Cartão Tramandaí X Imbé;Expresso São José;6,70;5;10;RS;Tramandaí;08/06/2026
 8977;Expresso São José - Cartão Cidreira X Quintão;Expresso São José;10,90;5;10;RS;Tramandaí;24/08/2026
-9649;Expresso São José - Cartão Imbé Municipal;Expresso São José;4,99;5;10;RS;Tramandaí;13/06/2025
+9649;Expresso São José - Cartão Municipal Imbé;Expresso São José;4,99;5;10;RS;Tramandaí;13/06/2025
 10898;Expresso São José - Cartão Cidreira X Osório;Expresso São José;20,60;5;10;RS;Tramandaí;12/11/2025
 15101;Expresso São José - Cartão Capão da Canoa X Rainha do Mar;Expresso São José;6,70;5;10;RS;Tramandaí;08/06/2026
 15134;Expresso São José - Cartão Capão da Canoa X Morro Alto;Expresso São José;10,35;5;10;RS;Tramandaí;12/06/2026
@@ -1306,6 +1306,7 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 16260;Expresso São José - Cartão Capão da Canoa X Curumim (Linha E823);Expresso São José;6,70;5;10;RS;Tramandaí;08/06/2026
 19467;Expresso São José - Cartão Curumim X Atlântidasul (Linha E107);Expresso São José;6,70;5;10;RS;Tramandaí;08/06/2026
 19623;Expresso São José - Cartão Municipal Tramandaí;Expresso São José;5,20;5;10;RS;Tramandaí;05/05/2026
+19972;Expresso São José - Cartão Municipal Capão da Canoa;Expresso São José;5,60;5;10;RS;Tramandaí;28/12/2026
 6755;Expresso Vitória - Cartão Charqueada Urbano;Expresso Vitória (VT Metroplan);3,60;5;10;RS;Porto Alegre;01/06/2019
 6205;Expresso Vitória - Charqueadas X Ipiranga Semi Direto (com seguro) Linha 898;Expresso Vitória - (VT Metroplan);28,55;5;10;RS;Porto Alegre;17/06/2026
 6206;Expresso Vitória - Charqueadas X São Jerônimo (sem seguro) Linha 382;Expresso Vitória - (VT Metroplan);9,25;5;10;RS;Porto Alegre;17/06/2026

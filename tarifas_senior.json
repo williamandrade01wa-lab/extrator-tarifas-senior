@@ -5075,7 +5075,7 @@
         "codigo": "1078",
         "nome": "Valadarense Mobi Card - Cartão Frei Inocêncio X Intermunicipal",
         "fornecedor": "Mobi Valadarense",
-        "valor": "15,50",
+        "valor": "16,37",
         "uf": "MG",
         "cidade": "Governador Valadares"
     },
@@ -10321,7 +10321,7 @@
     },
     {
         "codigo": "9649",
-        "nome": "Expresso São José - Cartão Imbé Municipal",
+        "nome": "Expresso São José - Cartão Municipal Imbé",
         "fornecedor": "Expresso São José",
         "valor": "4,99",
         "uf": "RS",
@@ -10452,6 +10452,14 @@
         "nome": "Expresso São José - Cartão Municipal Tramandaí",
         "fornecedor": "Expresso São José",
         "valor": "5,20",
+        "uf": "RS",
+        "cidade": "Tramandaí"
+    },
+    {
+        "codigo": "19972",
+        "nome": "Expresso São José - Cartão Municipal Capão da Canoa",
+        "fornecedor": "Expresso São José",
+        "valor": "5,60",
         "uf": "RS",
         "cidade": "Tramandaí"
     },
