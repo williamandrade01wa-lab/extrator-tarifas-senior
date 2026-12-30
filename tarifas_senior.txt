@@ -134,6 +134,7 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 19950;Univale - BA - Cartão Nova Dias D Ávila X Salvador;Univale - BA;15,30;5;10;BA;Dias D ávila;04/12/2026
 3825;Via Feira - Cartão Municipal Feira de Santana;Via Feira;5,40;5;10;BA;Feira de Santana;19/01/2026
 15948;Viação Águia Azul - Cartão Arraial X Trancoso;Viação Águia Azul;18,00;5;10;BA;Arraial D ajuda;30/07/2025
+19974;Viação Águia Azul - Cartão Balsa X Centro;Viação Águia Azul;10,00;5;10;BA;Arraial D ajuda;29/12/2026
 2335;Viação Cidade de Barreiras - Cartão Municipal Barreiras;Viação Cidade de Barreiras;5,00;5;10;BA;Barreiras;08/06/2026
 15467;Viação Itamaraju - Cartão Municipal Itamaraju;Viação Itamaraju;4,00;5;10;BA;Itamaraju;04/12/2024
 15143;Viação Itapetinga - Cartão Municipal Itapetinga;Viação Itapetinga;4,00;5;10;BA;Itapetinga;17/06/2024

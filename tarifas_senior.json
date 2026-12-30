@@ -1080,6 +1080,14 @@
         "cidade": "Arraial D ajuda"
     },
     {
+        "codigo": "19974",
+        "nome": "Viação Águia Azul - Cartão Balsa X Centro",
+        "fornecedor": "Viação Águia Azul",
+        "valor": "10,00",
+        "uf": "BA",
+        "cidade": "Arraial D ajuda"
+    },
+    {
         "codigo": "2335",
         "nome": "Viação Cidade de Barreiras - Cartão Municipal Barreiras",
         "fornecedor": "Viação Cidade de Barreiras",
