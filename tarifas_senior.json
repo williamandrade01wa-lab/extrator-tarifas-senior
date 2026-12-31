@@ -7618,16 +7618,8 @@
     {
         "codigo": "490",
         "nome": "SETRANS Vem Grande Recife - Cartão SETRANS - Vem Grande Recife",
-        "fornecedor": "SETRANS - Vem Grande Recife",
+        "fornecedor": "SETRANS Vem Grande Recife",
         "valor": "0,01",
-        "uf": "PE",
-        "cidade": "Recife"
-    },
-    {
-        "codigo": "2921",
-        "nome": "SETRANS Vem Grande Recife - Cartão Metrô Unitário",
-        "fornecedor": "SETRANS - Vem Grande Recife",
-        "valor": "4,25",
         "uf": "PE",
         "cidade": "Recife"
     },
@@ -7660,6 +7652,14 @@
         "nome": "SETRANS Vem Grande Recife - Cartão Candeias (Opcional)",
         "fornecedor": "SETRANS Vem Grande Recife",
         "valor": "8,70",
+        "uf": "PE",
+        "cidade": "Recife"
+    },
+    {
+        "codigo": "2921",
+        "nome": "SETRANS Vem Grande Recife - Cartão Metrô Unitário",
+        "fornecedor": "SETRANS Vem Grande Recife",
+        "valor": "4,25",
         "uf": "PE",
         "cidade": "Recife"
     },

@@ -951,14 +951,14 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 10885;Rodotur Turismo - Cartão Goiana X Goiana;Rodotur Turismo - Novo Sistema;5,00;5;10;PE;Olinda;07/12/2026
 16214;Rodotur Turismo - Cartão Tejucupapo X Goiana;Rodotur Turismo - Novo Sistema;7,50;5;10;PE;Olinda;07/12/2026
 16226;Rodotur Turismo - Cartão Paulista X Ponta de Pedras;Rodotur Turismo - Novo Sistema;19,00;5;10;PE;Olinda;07/12/2026
-490;SETRANS Vem Grande Recife - Cartão SETRANS - Vem Grande Recife;SETRANS - Vem Grande Recife;0,01;5;10;PE;Recife;01/01/2000
-2921;SETRANS Vem Grande Recife - Cartão Metrô Unitário;SETRANS - Vem Grande Recife;4,25;5;10;PE;Recife;05/01/2020
-2567;SETRANS Vem Grande Recife - Cartão Recife Municipal (Tarifa A);SETRANS Vem Grande Recife;4,50;5;10;PE;Recife;03/02/2026
-2910;SETRANS Vem Grande Recife - Cartão 191 Recife - Porto de Galinhas (N. Sra O);SETRANS Vem Grande Recife;14,80;5;10;PE;Recife;08/01/2025
-2912;SETRANS Vem Grande Recife - Cartão 195 Recife - Porto de Galinhas (Opcional);SETRANS Vem Grande Recife;22,50;5;10;PE;Recife;03/02/2026
-2917;SETRANS Vem Grande Recife - Cartão Candeias (Opcional);SETRANS Vem Grande Recife;8,70;5;10;PE;Recife;03/02/2026
-2924;SETRANS Vem Grande Recife - Cartão Recife Municipal (Tarifa G);SETRANS Vem Grande Recife;3,00;5;10;PE;Recife;03/02/2026
-8865;SETRANS Vem Grande Recife - Cartão 214 – UR-02/Ibura (opcional);SETRANS Vem Grande Recife;8,70;5;10;PE;Recife;03/02/2026
+490;SETRANS Vem Grande Recife - Cartão SETRANS - Vem Grande Recife;SETRANS Vem Grande Recife;0,01;7;10;PE;Recife;01/01/2000
+2567;SETRANS Vem Grande Recife - Cartão Recife Municipal (Tarifa A);SETRANS Vem Grande Recife;4,50;7;10;PE;Recife;03/02/2026
+2910;SETRANS Vem Grande Recife - Cartão 191 Recife - Porto de Galinhas (N. Sra O);SETRANS Vem Grande Recife;14,80;7;10;PE;Recife;08/01/2025
+2912;SETRANS Vem Grande Recife - Cartão 195 Recife - Porto de Galinhas (Opcional);SETRANS Vem Grande Recife;22,50;7;10;PE;Recife;03/02/2026
+2917;SETRANS Vem Grande Recife - Cartão Candeias (Opcional);SETRANS Vem Grande Recife;8,70;7;10;PE;Recife;03/02/2026
+2921;SETRANS Vem Grande Recife - Cartão Metrô Unitário;SETRANS Vem Grande Recife;4,25;7;10;PE;Recife;05/01/2020
+2924;SETRANS Vem Grande Recife - Cartão Recife Municipal (Tarifa G);SETRANS Vem Grande Recife;3,00;7;10;PE;Recife;03/02/2026
+8865;SETRANS Vem Grande Recife - Cartão 214 – UR-02/Ibura (opcional);SETRANS Vem Grande Recife;8,70;7;10;PE;Recife;03/02/2026
 19953;BRT - Teresina X Monsenhor Gil (Vencimento 40 dias);BRT;17,50;5;10;PI;Teresina;08/12/2026
 1358;Setut - Cartão Setut Urbano Teresina;Setut;4,00;5;10;PI;Teresina;03/02/2020
 15995;Araucária - Cartão Angélica X Guadalupe;Araucária;5,90;5;10;PR;Araucária;17/06/2026
@@ -1074,7 +1074,7 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 15069;Viza Transportes - Cartão Santa Terezinha X Foz do Iguaçu;Viza Transportes - Eletrônico;7,10;5;10;PR;Foz do Iguaçu;20/07/2026
 16060;Bamonte - Cartão Municipal Barra do Piraí;Bamonte - Novo Sistema;3,60;5;10;RJ;Barra do Piraí;23/09/2026
 15191;Fênix RJ;Fênix RJ;0,01;5;10;RJ;Rio de Janeiro;14/08/2024
-19602;Jaé - Cartão Municipal Rio de Janeiro;Jaé;5,00;3;10;RJ;Rio de Janeiro;23/04/2026
+19602;Jaé - Cartão Municipal Rio de Janeiro;Jaé;5,00;3;10;RJ;Rio de Janeiro;30/12/2026
 19603;Jaé - Cartão Ônibus Executivo;Jaé;0,01;3;10;RJ;Rio de Janeiro;23/04/2026
 19604;Jaé - Cartão Ônibus Executivo Tarifa Fixa;Jaé;23,00;3;10;RJ;Rio de Janeiro;23/04/2026
 19605;Jaé - Cartão Integração Ônibus + Metrô;Jaé;7,90;3;10;RJ;Rio de Janeiro;23/04/2026
@@ -2836,12 +2836,12 @@ Cod.;Nome;Fornecedor;Valor Unit.;Prazo recarga;Prazo cartão novo;UF;Cidade;Data 
 19773;Sou Diadema - Cartão Municipal Diadema;Sou Diadema - QR-Code;7,50;5;10;SP;Diadema;30/06/2026
 19774;Repasse - Cartão Municipal Diadema (Blacklist);Sou Diadema - QR-Code;9,99;5;10;SP;Diadema;01/07/2026
 6134;Sou Indaiatuba - Cartão Sou Indaiatuba;Sou Indaiatuba;4,10;5;10;SP;INDAIATUBA;10/02/2019
-89;SPTRANS - Bilhete Único - Municipal / São Paulo;SPTrans;5,82;3;5;SP;São Paulo;05/01/2026
-214;SPTRANS - Bilhete Único - Integração Ônibus/Metrô / CPTM / São Paulo;SPTrans;11,32;3;5;SP;São Paulo;05/01/2026
-218;SPTRANS - Bilhete Único - Metrô / São Paulo;SPTrans;5,92;3;5;SP;São Paulo;05/01/2026
-384;SPTRANS - Bilhete Único - CPTM / São Paulo;SPTrans;5,92;3;5;SP;São Paulo;05/01/2026
-8126;SPTRANS - Bilhete Único - Integração Ônibus + Metrô/CPTM Madrugador;SPTrans;10,28;3;5;SP;São Paulo;05/01/2026
-15366;SPTRANS - Bilhete Único Variável;SPTrans;0,01;3;5;SP;São Paulo;20/09/2024
+89;SPTRANS - Bilhete Único - Municipal / São Paulo;SPTrans;5,82;7;5;SP;São Paulo;05/01/2026
+214;SPTRANS - Bilhete Único - Integração Ônibus/Metrô / CPTM / São Paulo;SPTrans;11,32;7;5;SP;São Paulo;05/01/2026
+218;SPTRANS - Bilhete Único - Metrô / São Paulo;SPTrans;5,92;7;5;SP;São Paulo;05/01/2026
+384;SPTRANS - Bilhete Único - CPTM / São Paulo;SPTrans;5,92;7;5;SP;São Paulo;05/01/2026
+8126;SPTRANS - Bilhete Único - Integração Ônibus + Metrô/CPTM Madrugador;SPTrans;10,28;7;5;SP;São Paulo;05/01/2026
+15366;SPTRANS - Bilhete Único Variável;SPTrans;0,01;7;5;SP;São Paulo;20/09/2024
 3273;Sou - São Carlos - Cartão Municipal São Carlos;Suzantur (Sancetur);5,25;5;10;SP;São Carlos;13/01/2025
 15739;TCA Araras - Cartão Municipal Araras;TCA Araras - Novo Sistema;4,50;5;10;SP;Araras;06/06/2025
 693;TCI Transporte - Cartão Municipal Itatiba;TCI Transporte;9,22;5;10;SP;Itatiba;14/05/2026
